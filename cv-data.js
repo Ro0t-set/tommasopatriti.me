@@ -97,10 +97,11 @@ const CV_DATA = {
             type: "projects",
             items: [
                 {
-                    date: "2026",
+                    date: { it: "10 mar 2026 — Presente", en: "10 Mar 2026 — Present" },
                     title: { it: "Gestionale immobiliare", en: "Real estate management platform" },
                     client: "Dalmonte Immobiliare",
                     description: { it: "Sviluppo di un gestionale su misura per Dalmonte Immobiliare, pensato per semplificare l’organizzazione del lavoro e la gestione delle attività dell’agenzia.", en: "Development of a custom management platform for Dalmonte Immobiliare, designed to simplify work organisation and the agency’s daily operations." },
+                    tech: ["Next.js", "Mantine", "Cloudflare Workers", "D1", "R2"],
                     logo: "assets/logos/dalmonte.png"
                 },
                 {
@@ -120,7 +121,7 @@ const CV_DATA = {
                     tech: ["Android SDK", "Kotlin", "Java", "RabbitMQ", { it: "Architettura Esagonale", en: "Hexagonal Architecture" }, "Scrum"]
                 },
                 {
-                    date: "2026",
+                    date: { it: "Fino a mag 2026", en: "Through May 2026" },
                     title: { it: "Sito web, tesseramenti AICS e pagamenti online", en: "Website, AICS memberships and online payments" },
                     client: { it: "Presa B+ — Palestra Boulder", en: "Presa B+ — Bouldering Gym" },
                     description: { it: "Sito web per palestra boulder con gestione dei contenuti, iscrizioni e pagamenti online. Include un’area amministrativa per gestire soci, tesseramenti AICS e pagamenti.", en: "Website for a bouldering gym with content management, registrations and online payments. Includes an admin area to manage members, AICS memberships and payments." },

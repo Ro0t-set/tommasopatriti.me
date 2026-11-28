@@ -256,8 +256,9 @@
     }
     </script>
     
-    <link rel="stylesheet" href="styles.css?v=20261116-software-appraisal">
+    <link rel="stylesheet" href="styles.css?v=20261128-stack">
     <link rel="stylesheet" href="cv-styles.css?v=20261011-print-system-2">
+    <link rel="stylesheet" href="journey.css?v=9">
 </head>
 <body class="home poster-layout">
     <div class="scroll-progress" aria-hidden="true"></div>
@@ -266,10 +267,7 @@
     <nav class="scene-dots" aria-label="Indice sezioni">
         <a href="#intro" data-dot="intro" aria-label="Intro"></a>
         <a href="#services-heading" data-dot="services-heading" aria-label="Servizi"></a>
-        <a href="#experience-heading" data-dot="experience-heading" aria-label="Esperienza"></a>
-        <a href="#freelance-heading" data-dot="freelance-heading" aria-label="Collaborazioni"></a>
-        <a href="#project-details-heading" data-dot="project-details-heading" aria-label="Progetti nel dettaglio"></a>
-        <a href="#education-heading" data-dot="education-heading" aria-label="Formazione e credenziali"></a>
+        <a href="#experience-heading" data-dot="experience-heading" aria-label="Percorso / Career path"></a>
         <a href="#research-heading" data-dot="research-heading" aria-label="Ricerca / Research"></a>
         <a href="#contact-heading" data-dot="contact-heading" aria-label="Contatti"></a>
     </nav>
@@ -419,410 +417,238 @@
             </div>
         </section>
 
-        <!-- Experience Section -->
-        <section class="section reveal" aria-labelledby="experience-heading">
-            <h2 id="experience-heading" class="section-title" data-it="Esperienza" data-en="Experience">Esperienza</h2>
-
-            <div class="timeline reveal-stagger">
-                <article class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2024 — <span data-it="Presente" data-en="Present">Presente</span></span>
-                        <h3 data-it="Software Engineer Freelance" data-en="Freelance Software Engineer">Software Engineer Freelance</h3>
-                        <p class="timeline-company">Bologna, Italia</p>
-                        <p class="timeline-desc" data-it="Progettazione e sviluppo di architetture microservizi, sistemi distribuiti e soluzioni cloud-native." data-en="Design and development of microservices architectures, distributed systems and cloud-native solutions.">Progettazione e sviluppo di architetture microservizi, sistemi distribuiti e soluzioni cloud-native.</p>
-                    </div>
-                </article>
-
-                <article class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2024</span>
-                        <h3 data-it="Cloud Engineer — Tirocinio" data-en="Cloud Engineer — Internship">Cloud Engineer — Tirocinio</h3>
-                        <p class="timeline-company">
-                            <img class="timeline-logo" src="assets/logos/dallara.svg" alt="" loading="lazy" width="20" height="20">
-                            Dallara Automobili
-                        </p>
-                        <p class="timeline-desc" data-it="Sistema Simulation as a Service con architettura microservizi. Autoscaling con KEDA, Prometheus e Kubernetes. Backend in Golang." data-en="Simulation as a Service system with microservices architecture. Autoscaling with KEDA, Prometheus and Kubernetes. Backend in Golang.">Sistema Simulation as a Service con architettura microservizi. Autoscaling con KEDA, Prometheus e Kubernetes. Backend in Golang.</p>
-                    </div>
-                </article>
-
-                <article class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2023 — 2024</span>
-                        <h3 data-it="Tutor Universitario" data-en="University Tutor">Tutor Universitario</h3>
-                        <p class="timeline-company">
-                            <img class="timeline-logo" src="assets/logos/unibo.png" alt="" loading="lazy" width="20" height="20">
-                            Università di Bologna
-                        </p>
-                        <p class="timeline-desc" data-it="Supporto alla didattica per studenti con DSA." data-en="Teaching support for students with learning disabilities.">Supporto alla didattica per studenti con DSA.</p>
-                    </div>
-                </article>
-            </div>
-            <button class="btn btn-secondary" id="openCvModal">
-                <i data-lucide="file-text"></i>
-                <span data-it="Scarica CV" data-en="Download CV">Scarica CV</span>
-            </button>
-        </section>
-
-        <!-- Freelance Projects and Collaborations Overview -->
-        <section class="section project-showcase reveal" aria-labelledby="freelance-heading" data-project-carousel>
-            <div class="showcase-header">
-                <h2 id="freelance-heading" class="section-title" data-it="Collaborazioni" data-en="Collaborations">Collaborazioni</h2>
-            </div>
-            <div class="showcase-viewport" id="project-viewport" tabindex="0" role="region" aria-label="Collaborazioni, scorri per esplorare">
-                <div class="showcase-track">
-                    <a class="showcase-tile" href="#project-dalmonte">
-                        <span class="showcase-logo"><img src="assets/logos/dalmonte.png" alt="" width="80" height="60" loading="lazy"></span>
-                        <h3 data-it="Dalmonte Immobiliare" data-en="Dalmonte Immobiliare">Dalmonte Immobiliare</h3>
-                        <p data-it="Gestionale su misura per le attività dell’agenzia." data-en="Custom management software for the agency’s daily work.">Gestionale su misura per le attività dell’agenzia.</p>
-                    </a>
-                    <a class="showcase-tile" href="#project-aicsform">
-                        <span class="showcase-logo"><img src="assets/logos/aicsform.svg" alt="" width="80" height="60" loading="lazy"></span>
-                        <h3 data-it="AicsForm" data-en="AicsForm">AicsForm</h3>
-                        <p data-it="Iscrizioni, soci e pagamenti per le associazioni." data-en="Registrations, members and payments for associations.">Iscrizioni, soci e pagamenti per le associazioni.</p>
-                    </a>
-                    <a class="showcase-tile" href="#project-idem">
-                        <span class="showcase-logo"><img src="assets/logos/idem.png" alt="" width="80" height="60" loading="lazy"></span>
-                        <h3 data-it="IDEM Srl" data-en="IDEM Srl">IDEM Srl</h3>
-                        <p data-it="Sviluppo Android in Kotlin e Java." data-en="Android development in Kotlin and Java.">Sviluppo Android in Kotlin e Java.</p>
-                    </a>
-                    <a class="showcase-tile" href="#project-presa-b-piu">
-                        <span class="showcase-logo"><img src="assets/logos/presabpiu.svg" alt="" width="80" height="60" loading="lazy"></span>
-                        <h3 data-it="Presa B+" data-en="Presa B+">Presa B+</h3>
-                        <p data-it="Sito web, tesseramenti e pagamenti online." data-en="Website, memberships and online payments.">Sito web, tesseramenti e pagamenti online.</p>
-                    </a>
-                    <a class="showcase-tile" href="#project-nowhere">
-                        <span class="showcase-logo"><img src="assets/logos/nowhere.png" alt="" width="80" height="60" loading="lazy"></span>
-                        <h3 data-it="Nowhere Solutions &amp; Web" data-en="Nowhere Solutions &amp; Web">Nowhere Solutions &amp; Web</h3>
-                        <p data-it="Client Angular per dashboard e flussi operativi." data-en="Angular clients for dashboards and operational workflows.">Client Angular per dashboard e flussi operativi.</p>
-                    </a>
-                    <a class="showcase-tile" href="#project-agrimercati">
-                        <span class="showcase-logo"><img src="assets/logos/agrimercati.png" alt="" width="80" height="60" loading="lazy"></span>
-                        <h3 data-it="AgriMercati" data-en="AgriMercati">AgriMercati</h3>
-                        <p data-it="Prezzi dei mercati agricoli, dashboard e app mobile." data-en="Agricultural market prices, dashboards and mobile apps.">Prezzi dei mercati agricoli, dashboard e app mobile.</p>
-                    </a>
-                    <a class="showcase-tile" href="#project-elaria">
-                        <span class="showcase-logo"><img src="assets/logos/elaria.png" alt="" width="80" height="60" loading="lazy"></span>
-                        <h3 data-it="Elaria" data-en="Elaria">Elaria</h3>
-                        <p data-it="Microservizi e infrastruttura cloud per un gestionale modulare." data-en="Microservices and cloud infrastructure for modular business software.">Microservizi e infrastruttura cloud per un gestionale modulare.</p>
-                    </a>
-                    <a class="showcase-tile" href="#project-unibo-react">
-                        <span class="showcase-logo"><img src="assets/logos/unibo.png" alt="" width="80" height="60" loading="lazy"></span>
-                        <h3 data-it="Università di Bologna" data-en="University of Bologna">Università di Bologna</h3>
-                        <p data-it="Frontend React per la prevenzione dell’abbandono universitario." data-en="React frontend for university dropout prevention.">Frontend React per la prevenzione dell’abbandono universitario.</p>
-                    </a>
-                    <a class="showcase-tile" href="#project-discover">
-                        <span class="showcase-logo"><img src="assets/logos/unibo.png" alt="" width="80" height="60" loading="lazy"></span>
-                        <h3 data-it="Università di Bologna · Discov.er" data-en="University of Bologna · Discov.er">Università di Bologna · Discov.er</h3>
-                        <p data-it="Machine learning e previsioni di dati ambientali." data-en="Machine learning and environmental-data forecasting.">Machine learning e previsioni di dati ambientali.</p>
-                    </a>
+        <div class="section journey" id="experience-heading">
+            <section class="journey-track is-study" id="education-heading" aria-labelledby="journey-study-heading">
+                <h2 class="journey-track-title" id="journey-study-heading" data-it="Studio e ricerca" data-en="Study and research">Studio e ricerca</h2>
+                <div class="journey-timeline">
+                    <section class="journey-era" aria-labelledby="journey-2019">
+                        <h3 class="journey-year" id="journey-2019"><span>2019</span></h3>
+                        <div class="journey-nodes">
+                        <details id="triennale" class="journey-card is-left" style="--row: 1" data-state="ended">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><img src="assets/logos/unibo.png" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="Laurea triennale" data-en="Bachelor’s degree">Laurea triennale</span>
+                                        <span class="journey-role" data-it="Università di Bologna" data-en="University of Bologna">Università di Bologna</span>
+                                        <span class="journey-period" data-it="2019–2022" data-en="2019–2022">2019–2022</span>
+                                        <span class="journey-state" data-it="Concluso" data-en="Completed">Concluso</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
+                        </div>
+                    </section>
+                    <section class="journey-era" aria-labelledby="journey-2022">
+                        <h3 class="journey-year" id="journey-2022"><span>2022</span></h3>
+                        <div class="journey-nodes">
+                        <details id="magistrale" class="journey-card is-right" style="--row: 1" data-state="ended">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><img src="assets/logos/unibo.png" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="Laurea magistrale" data-en="Master’s degree">Laurea magistrale</span>
+                                        <span class="journey-role" data-it="Università di Bologna" data-en="University of Bologna">Università di Bologna</span>
+                                        <span class="journey-period" data-it="2022–2025" data-en="2022–2025">2022–2025</span>
+                                        <span class="journey-state" data-it="Concluso" data-en="Completed">Concluso</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
+                        </div>
+                    </section>
+                    <section class="journey-era" aria-labelledby="journey-2023">
+                        <h3 class="journey-year" id="journey-2023"><span>2023</span></h3>
+                        <div class="journey-nodes">
+                        <details id="erasmus" class="journey-card is-left" style="--row: 1" data-state="ended">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><i data-lucide="plane" aria-hidden="true"></i></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="Erasmus+" data-en="Erasmus+">Erasmus+</span>
+                                        <span class="journey-role" data-it="UPC · Barcellona" data-en="UPC · Barcelona">UPC · Barcellona</span>
+                                        <span class="journey-period" data-it="2023" data-en="2023">2023</span>
+                                        <span class="journey-state" data-it="Concluso" data-en="Completed">Concluso</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
+                        <details id="paper-lora" class="journey-card is-right" style="--row: 1" data-state="milestone">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><i data-lucide="file-text"></i></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="Paper LoRa Mesh" data-en="LoRa Mesh paper">Paper LoRa Mesh</span>
+                                        <span class="journey-role" data-it="Reti IoT in mare · IEEE CCNC" data-en="Marine IoT networks · IEEE CCNC">Reti IoT in mare · IEEE CCNC</span>
+                                        <span class="journey-period">2023</span>
+                                        <span class="journey-state" data-it="Pubblicato" data-en="Published">Pubblicato</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
+                        <details id="tutor" class="journey-card is-left" style="--row: 2" data-state="ended">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><img src="assets/logos/unibo.png" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="Tutor universitario" data-en="University tutor">Tutor universitario</span>
+                                        <span class="journey-role" data-it="Università di Bologna" data-en="University of Bologna">Università di Bologna</span>
+                                        <span class="journey-period" data-it="2023–2024" data-en="2023–2024">2023–2024</span>
+                                        <span class="journey-state" data-it="Concluso" data-en="Completed">Concluso</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
+                        </div>
+                    </section>
+                    <section class="journey-era" aria-labelledby="journey-2024">
+                        <h3 class="journey-year" id="journey-2024"><span>2024</span></h3>
+                        <div class="journey-nodes">
+                        <details id="dallara" class="journey-card is-right" style="--row: 1" data-state="ended">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><img src="assets/logos/dallara.svg" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="Dallara" data-en="Dallara">Dallara</span>
+                                        <span class="journey-role" data-it="Tirocinio e tesi sulle simulazioni cloud" data-en="Internship and thesis on cloud simulation">Tirocinio e tesi sulle simulazioni cloud</span>
+                                        <span class="journey-period" data-it="Lug–nov 2024" data-en="Jul–Nov 2024">Lug–nov 2024</span>
+                                        <span class="journey-state" data-it="Concluso" data-en="Completed">Concluso</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
+                        </div>
+                    </section>
                 </div>
-            </div>
-        </section>
-
-        <!-- Individual Project Details -->
-        <section class="section reveal" aria-labelledby="project-details-heading">
-            <h2 id="project-details-heading" class="section-title" data-it="Progetti nel dettaglio" data-en="Projects in detail">Progetti nel dettaglio</h2>
-
-            <div class="freelance-grid reveal-stagger">
-                <article class="freelance-card" id="project-dalmonte">
-                    <div class="freelance-header">
-                        <div class="freelance-meta">
-                            <img class="freelance-logo freelance-logo--wide" src="assets/logos/dalmonte.png" alt="Dalmonte Immobiliare" loading="lazy" width="80" height="40">
-
-
+            </section>
+            <section class="journey-track is-work" id="professional-heading" aria-labelledby="journey-work-heading">
+                <h2 class="journey-track-title" id="journey-work-heading" data-it="Esperienza da freelancer" data-en="Freelance experience">Esperienza da freelancer</h2>
+                <div class="journey-timeline">
+                    <section class="journey-era" id="freelance-heading" aria-labelledby="journey-2025">
+                        <h3 class="journey-year" id="journey-2025"><span>2025</span></h3>
+                        <div class="journey-nodes">
+                        <details id="project-discover" class="journey-card is-left" style="--row: 1" data-state="ended">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><img src="assets/logos/unibo.png" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="DISCOV.ER" data-en="DISCOV.ER">DISCOV.ER</span>
+                                        <span class="journey-role" data-it="Ricerca · Università di Bologna" data-en="Research · University of Bologna">Ricerca · Università di Bologna</span>
+                                        <span class="journey-period" data-it="2025–2026" data-en="2025–2026">2025–2026</span>
+                                        <span class="journey-state" data-it="Concluso" data-en="Completed">Concluso</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
+                        <details id="project-elaria" class="journey-card is-right" style="--row: 1" data-state="maintained">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><img src="assets/logos/elaria.png" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="Elaria" data-en="Elaria">Elaria</span>
+                                        <span class="journey-role" data-it="Infrastruttura del gestionale" data-en="Management platform infrastructure">Infrastruttura del gestionale</span>
+                                        <span class="journey-period" data-it="Dal 2025" data-en="Since 2025">Dal 2025</span>
+                                        <span class="journey-state" data-it="In mantenimento" data-en="Under maintenance">In mantenimento</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
+                        <details id="project-unibo-react" class="journey-card is-left" style="--row: 2" data-state="ended">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><img src="assets/logos/unibo.png" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="Dashboard UniBo" data-en="UniBo dashboard">Dashboard UniBo</span>
+                                        <span class="journey-role" data-it="Frontend React per la ricerca" data-en="React frontend for research">Frontend React per la ricerca</span>
+                                        <span class="journey-period" data-it="Ago–dic 2025" data-en="Aug–Dec 2025">Ago–dic 2025</span>
+                                        <span class="journey-state" data-it="Concluso" data-en="Completed">Concluso</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
+                        <details id="project-nowhere" class="journey-card is-right" style="--row: 2" data-state="ended">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><img src="assets/logos/nowhere.png" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="Nowhere" data-en="Nowhere">Nowhere</span>
+                                        <span class="journey-role" data-it="Dashboard operative in Angular" data-en="Angular operations dashboards">Dashboard operative in Angular</span>
+                                        <span class="journey-period" data-it="2025–2026" data-en="2025–2026">2025–2026</span>
+                                        <span class="journey-state" data-it="Concluso" data-en="Completed">Concluso</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
                         </div>
-                    </div>
-                    <div class="freelance-body">
-                        <div class="freelance-caption"><span class="freelance-client">Dalmonte Immobiliare</span><span class="freelance-year">2026</span></div>
-                    <h3 data-it="Gestionale immobiliare" data-en="Real estate management platform">Gestionale immobiliare</h3>
-                    <p data-it="Sviluppo di un gestionale su misura per Dalmonte Immobiliare, pensato per semplificare l’organizzazione del lavoro e la gestione delle attività dell’agenzia." data-en="Development of a custom management platform for Dalmonte Immobiliare, designed to simplify work organisation and the agency’s daily operations.">Sviluppo di un gestionale su misura per Dalmonte Immobiliare, pensato per semplificare l’organizzazione del lavoro e la gestione delle attività dell’agenzia.</p>
-                    </div>
-                </article>
-
-                <article class="freelance-card" id="project-aicsform">
-                    <div class="freelance-header">
-                        <div class="freelance-meta">
-                            <img class="freelance-logo" src="assets/logos/aicsform.svg" alt="AicsForm" loading="lazy" width="40" height="40">
-
-
+                    </section>
+                    <section class="journey-era" id="project-details-heading" aria-labelledby="journey-2026">
+                        <h3 class="journey-year" id="journey-2026"><span>2026</span></h3>
+                        <div class="journey-nodes">
+                        <details id="project-agrimercati" class="journey-card is-left" style="--row: 1" data-state="maintained">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><img src="assets/logos/agrimercati.png" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="AgriMercati" data-en="AgriMercati">AgriMercati</span>
+                                        <span class="journey-role" data-it="Prezzi e listini agricoli" data-en="Agricultural prices and market reports">Prezzi e listini agricoli</span>
+                                        <span class="journey-period" data-it="Dal 2026" data-en="Since 2026">Dal 2026</span>
+                                        <span class="journey-state" data-it="In mantenimento" data-en="Under maintenance">In mantenimento</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
+                        <details id="project-dalmonte" class="journey-card is-right" style="--row: 1" data-state="active">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><img src="assets/logos/dalmonte.png" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="Dalmonte Immobiliare" data-en="Dalmonte Immobiliare">Dalmonte Immobiliare</span>
+                                        <span class="journey-role" data-it="Gestionale immobiliare su misura" data-en="Custom real estate management platform">Gestionale immobiliare su misura</span>
+                                        <span class="journey-period" data-it="Dal 10 mar 2026" data-en="Since 10 Mar 2026">Dal 10 mar 2026</span>
+                                        <span class="journey-state" data-it="In corso" data-en="Ongoing">In corso</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
+                        <details id="project-presa-b-piu" class="journey-card is-left" style="--row: 2" data-state="ended">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><img src="assets/logos/presabpiu.svg" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="Presa B+" data-en="Presa B+">Presa B+</span>
+                                        <span class="journey-role" data-it="Sito e tesseramenti online" data-en="Website and online memberships">Sito e tesseramenti online</span>
+                                        <span class="journey-period" data-it="Mag 2026" data-en="May 2026">Mag 2026</span>
+                                        <span class="journey-state" data-it="Concluso" data-en="Completed">Concluso</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
+                        <details id="project-idem" class="journey-card is-left" style="--row: 3" data-state="active">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><img src="assets/logos/idem.png" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="IDEM" data-en="IDEM">IDEM</span>
+                                        <span class="journey-role" data-it="Sviluppo Android" data-en="Android development">Sviluppo Android</span>
+                                        <span class="journey-period" data-it="Da apr 2026" data-en="Since Apr 2026">Da apr 2026</span>
+                                        <span class="journey-state" data-it="In corso" data-en="Ongoing">In corso</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
+                        <details id="project-aicsform" class="journey-card is-right" style="--row: 3" data-state="active">
+                            <summary class="journey-node">
+                                    <span class="journey-logo" aria-hidden="true"><img src="assets/logos/aicsform.svg" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+                                    <span class="journey-node-copy">
+                                        <span class="journey-name" data-it="AicsForm" data-en="AicsForm">AicsForm</span>
+                                        <span class="journey-role" data-it="Iscrizioni, soci e pagamenti" data-en="Registration, membership and payments">Iscrizioni, soci e pagamenti</span>
+                                        <span class="journey-period" data-it="Dal 2026" data-en="Since 2026">Dal 2026</span>
+                                        <span class="journey-state" data-it="In corso" data-en="Ongoing">In corso</span>
+                                    </span>
+                                <span class="journey-toggle" aria-hidden="true"></span>
+                            </summary>
+                        </details>
                         </div>
-                        <a href="https://aicsform.it" target="_blank" rel="noopener noreferrer" class="freelance-link" aria-label="Visita AicsForm">
-                            <i data-lucide="external-link"></i>
-                        </a>
+                    </section>
+                    <div class="journey-end">
+                        <p class="journey-year"><span data-it="Oggi" data-en="Today">Oggi</span></p>
                     </div>
-                    <div class="freelance-body">
-                        <div class="freelance-caption"><span class="freelance-client">AicsForm</span><span class="freelance-year">2026</span></div>
-                    <h3 data-it="SaaS per la gestione delle associazioni" data-en="SaaS for association management">SaaS per la gestione delle associazioni</h3>
-                    <p data-it="Piattaforma SaaS multi-tenant per associazioni: iscrizioni e rinnovi, gestione soci, consensi e documenti, pagamenti con Stripe Connect, siti web delle associazioni e pass QR." data-en="Multi-tenant SaaS platform for associations: registrations and renewals, member management, consents and documents, Stripe Connect payments, association websites and QR passes.">Piattaforma SaaS multi-tenant per associazioni: iscrizioni e rinnovi, gestione soci, consensi e documenti, pagamenti con Stripe Connect, siti web delle associazioni e pass QR.</p>
-                    <div class="freelance-tech">
-                        <span>Nuxt 4</span>
-                        <span>Vue 3</span>
-                        <span>TypeScript</span>
-                        <span>Cloudflare Workers</span>
-                        <span>D1</span>
-                        <span>R2</span>
-                        <span>Stripe Connect</span>
-                        <span>Drizzle ORM</span>
-                    </div>
-                    </div>
-                </article>
-
-                <article class="freelance-card" id="project-idem">
-                    <div class="freelance-header">
-                        <div class="freelance-meta">
-                            <img class="freelance-logo" src="assets/logos/idem.png" alt="IDEM Srl" loading="lazy" width="40" height="40">
-
-
-                        </div>
-                        <a href="https://idem-tech.it/" target="_blank" rel="noopener noreferrer" class="freelance-link" aria-label="Visita IDEM">
-                            <i data-lucide="external-link"></i>
-                        </a>
-                    </div>
-                    <div class="freelance-body">
-                        <div class="freelance-caption"><span class="freelance-client">IDEM Srl</span><span class="freelance-year">2026</span></div>
-                    <h3 data-it="Sviluppatore Android" data-en="Android Developer">Sviluppatore Android</h3>
-                    <p data-it="Sviluppo Android in Kotlin/Java con integrazione RabbitMQ, architettura esagonale e lavoro in Scrum." data-en="Android development in Kotlin/Java with RabbitMQ integration, hexagonal architecture and Scrum delivery.">Sviluppo Android in Kotlin/Java con integrazione RabbitMQ, architettura esagonale e lavoro in Scrum.</p>
-                    <div class="freelance-tech">
-                        <span>Android SDK</span>
-                        <span>Kotlin</span>
-                        <span>Java</span>
-                        <span>RabbitMQ</span>
-                        <span data-it="Architettura Esagonale" data-en="Hexagonal Architecture">Architettura Esagonale</span>
-                        <span>Scrum</span>
-                    </div>
-                    </div>
-                </article>
-
-                <article class="freelance-card" id="project-presa-b-piu">
-                    <div class="freelance-header">
-                        <div class="freelance-meta">
-                            <img class="freelance-logo" src="assets/logos/presabpiu.svg" alt="Presa B+" loading="lazy" width="40" height="40">
-
-
-                        </div>
-                        <a href="https://presabpiu.it" target="_blank" rel="noopener noreferrer" class="freelance-link" aria-label="Visita Presa B+">
-                            <i data-lucide="external-link"></i>
-                        </a>
-                    </div>
-                    <div class="freelance-body">
-                        <div class="freelance-caption"><span class="freelance-client" data-it="Presa B+ — Palestra Boulder" data-en="Presa B+ — Bouldering Gym">Presa B+ — Palestra Boulder</span><span class="freelance-year">2026</span></div>
-                    <h3 data-it="Sito web, tesseramenti AICS e pagamenti online" data-en="Website, AICS memberships and online payments">Sito web, tesseramenti AICS e pagamenti online</h3>
-                    <p data-it="Sito web per palestra boulder con gestione dei contenuti, iscrizioni e pagamenti online. Include un’area amministrativa per gestire soci, tesseramenti AICS e pagamenti." data-en="Website for a bouldering gym with content management, registrations and online payments. Includes an admin area to manage members, AICS memberships and payments.">Sito web per palestra boulder con gestione dei contenuti, iscrizioni e pagamenti online. Include un’area amministrativa per gestire soci, tesseramenti AICS e pagamenti.</p>
-                    <div class="freelance-tech">
-                        <span>Astro 5</span>
-                        <span>TypeScript</span>
-                        <span>React</span>
-                        <span>Tailwind CSS</span>
-                        <span>Keystatic CMS</span>
-                        <span>Markdoc</span>
-                        <span>Cloudflare</span>
-                        <span>SumUp</span>
-                        <span data-it="Pagamenti online" data-en="Online Payments">Pagamenti online</span>
-                        <span>AICS</span>
-                        <span>SEO</span>
-                        <span>i18n</span>
-                    </div>
-                    </div>
-                </article>
-
-                <article class="freelance-card" id="project-nowhere">
-                    <div class="freelance-header">
-                        <div class="freelance-meta">
-                            <img class="freelance-logo freelance-logo--wide" src="assets/logos/nowhere.png" alt="Nowhere Solutions & Web" loading="lazy" width="80" height="40">
-
-
-                        </div>
-                        <a href="https://www.nowhere.it/" target="_blank" rel="noopener noreferrer" class="freelance-link" aria-label="Visita Nowhere">
-                            <i data-lucide="external-link"></i>
-                        </a>
-                    </div>
-                    <div class="freelance-body">
-                        <div class="freelance-caption"><span class="freelance-client">Nowhere Solutions & Web</span><span class="freelance-year">2025 — 2026</span></div>
-                    <h3 data-it="Client Web Angular" data-en="Angular Web Client">Client Web Angular</h3>
-                    <p data-it="Progettazione e sviluppo di client web Angular production-ready per dashboard operative e flussi utente complessi, con integrazione Keycloak, component library PrimeNG, grafici Chart.js, routing, form reattivi e build Docker/Traefik in ambiente multi-servizio." data-en="Design and development of production-ready Angular web clients for operational dashboards and complex user flows, with Keycloak integration, PrimeNG component library, Chart.js charts, routing, reactive forms and Docker/Traefik builds in a multi-service environment.">Progettazione e sviluppo di client web Angular production-ready per dashboard operative e flussi utente complessi, con integrazione Keycloak, component library PrimeNG, grafici Chart.js, routing, form reattivi e build Docker/Traefik in ambiente multi-servizio.</p>
-                    <div class="freelance-tech">
-                        <span>Angular 20</span>
-                        <span>TypeScript</span>
-                        <span>PrimeNG</span>
-                        <span>Keycloak</span>
-                        <span>RxJS</span>
-                        <span>Chart.js</span>
-                        <span>Tailwind CSS</span>
-                        <span>Docker</span>
-                        <span>Traefik</span>
-                    </div>
-                    </div>
-                </article>
-
-                <article class="freelance-card" id="project-agrimercati">
-                    <div class="freelance-header">
-                        <div class="freelance-meta">
-                            <img class="freelance-logo" src="assets/logos/agrimercati.png" alt="AgriMercati" loading="lazy" width="40" height="40">
-
-
-                        </div>
-                        <a href="https://agrimercati.it" target="_blank" rel="noopener noreferrer" class="freelance-link" aria-label="Visita AgriMercati">
-                            <i data-lucide="external-link"></i>
-                        </a>
-                    </div>
-                    <div class="freelance-body">
-                        <div class="freelance-caption"><span class="freelance-client">AgriMercati</span><span class="freelance-year">2025</span></div>
-                    <h3>AgriMercati</h3>
-                    <p data-it="Piattaforma per acquisire, normalizzare e distribuire prezzi delle commodity agricole italiane. Backend FastAPI con API Swagger/OpenAPI, scraping multi-mercato, download e deduplica PDF, parsing algoritmico con pdfplumber/Tesseract, fallback LLM OpenAI/Anthropic/Gemini, validazione automatica, tassonomia prodotti, scheduler APScheduler, dashboard e app mobile iOS/Android." data-en="Platform for acquiring, normalizing and distributing Italian agricultural commodity prices. FastAPI backend with Swagger/OpenAPI APIs, multi-market scraping, PDF download and deduplication, algorithmic parsing with pdfplumber/Tesseract, OpenAI/Anthropic/Gemini LLM fallback, automatic validation, product taxonomy, APScheduler jobs, dashboard and iOS/Android mobile app.">Piattaforma per acquisire, normalizzare e distribuire prezzi delle commodity agricole italiane. Backend FastAPI con API Swagger/OpenAPI, scraping multi-mercato, download e deduplica PDF, parsing algoritmico con pdfplumber/Tesseract, fallback LLM OpenAI/Anthropic/Gemini, validazione automatica, tassonomia prodotti, scheduler APScheduler, dashboard e app mobile iOS/Android.</p>
-                    <div class="freelance-tech">
-                        <span>FastAPI</span>
-                        <span>TypeScript</span>
-                        <span>Python</span>
-                        <span>SQLAlchemy</span>
-                        <span>pdfplumber</span>
-                        <span>Tesseract OCR</span>
-                        <span>Selenium</span>
-                        <span>OpenAI API</span>
-                        <span>Anthropic Claude</span>
-                        <span>Gemini</span>
-                        <span>APScheduler</span>
-                        <span>Swagger/OpenAPI</span>
-                    </div>
-                    </div>
-                </article>
-
-                <article class="freelance-card" id="project-elaria">
-                    <div class="freelance-header">
-                        <div class="freelance-meta">
-                            <img class="freelance-logo" src="assets/logos/elaria.png" alt="Elaria" loading="lazy" width="40" height="40">
-
-
-                        </div>
-                        <a href="https://elaria.it" target="_blank" rel="noopener noreferrer" class="freelance-link" aria-label="Visita Elaria">
-                            <i data-lucide="external-link"></i>
-                        </a>
-                    </div>
-                    <div class="freelance-body">
-                        <div class="freelance-caption"><span class="freelance-client">Elaria</span><span class="freelance-year">2025</span></div>
-                    <h3>Elaria</h3>
-                    <p data-it="Gestione dell'architettura a microservizi e dell'orchestrazione cloud per un gestionale modulare. Deploy Docker Swarm con reverse proxy Traefik, identity provider Keycloak, messaging RabbitMQ, servizi Spring Boot, osservabilità Grafana e procedure operative per ambienti production-like." data-en="Management of microservices architecture and cloud orchestration for a modular management platform. Docker Swarm deployment with Traefik reverse proxy, Keycloak identity provider, RabbitMQ messaging, Spring Boot services, Grafana observability and operational procedures for production-like environments.">Gestione dell'architettura a microservizi e dell'orchestrazione cloud per un gestionale modulare. Deploy Docker Swarm con reverse proxy Traefik, identity provider Keycloak, messaging RabbitMQ, servizi Spring Boot, osservabilità Grafana e procedure operative per ambienti production-like.</p>
-                    <div class="freelance-tech">
-                        <span>Spring Boot</span>
-                        <span>Docker Swarm</span>
-                        <span>Traefik</span>
-                        <span>Keycloak</span>
-                        <span>RabbitMQ</span>
-                        <span>Grafana</span>
-                        <span>PostgreSQL</span>
-                        <span>CI/CD</span>
-                        <span>Observability</span>
-                    </div>
-                    </div>
-                </article>
-                
-                <article class="freelance-card" id="project-unibo-react">
-                    <div class="freelance-header">
-                        <div class="freelance-meta">
-                            <img class="freelance-logo" src="assets/logos/unibo.png" alt="Università di Bologna" loading="lazy" width="40" height="40">
-
-
-                        </div>
-                        <a href="https://bandi.unibo.it/s/disi/disi-incarico-di-lavoro-autonomo-di-natura-libero-professionale-partita-iva-della-durata-di-4-mesi-480-ore-collaborazione-per-attivita-di-sviluppo-software-nell-ambito-di-una-piattaforma-per-la-prevenzione-dell-abbandono-universitario-basata-su" target="_blank" rel="noopener noreferrer" class="freelance-link" aria-label="Vedi bando">
-                            <i data-lucide="external-link"></i>
-                        </a>
-                    </div>
-                    <div class="freelance-body">
-                        <div class="freelance-caption"><span class="freelance-client" data-it="Università di Bologna" data-en="University of Bologna">Università di Bologna</span><span class="freelance-year">2025</span></div>
-                    <h3>React Frontend</h3>
-                    <p data-it="Frontend React per una piattaforma universitaria di prevenzione dell'abbandono basata su analytics predittivi. Implementazione di dashboard, viste dati, componenti riusabili, integrazione API, gestione stato e UX orientata al supporto decisionale." data-en="React frontend for a university dropout-prevention platform based on predictive analytics. Implemented dashboards, data views, reusable components, API integration, state management and decision-support UX.">Frontend React per una piattaforma universitaria di prevenzione dell'abbandono basata su analytics predittivi. Implementazione di dashboard, viste dati, componenti riusabili, integrazione API, gestione stato e UX orientata al supporto decisionale.</p>
-                    <div class="freelance-tech">
-                        <span>React</span>
-                        <span>TypeScript</span>
-                        <span>Vite</span>
-                        <span>REST API</span>
-                        <span>Dashboard</span>
-                        <span>Data Visualization</span>
-                        <span>UX</span>
-                        <span>State Management</span>
-                    </div>
-                    </div>
-                </article>
-                
-                <article class="freelance-card" id="project-discover">
-                    <div class="freelance-header">
-                        <div class="freelance-meta">
-                            <img class="freelance-logo" src="assets/logos/unibo.png" alt="Università di Bologna" loading="lazy" width="40" height="40">
-
-
-                        </div>
-                        <a href="https://www.unibo.it/it/ricerca/progetti-e-iniziative/pr-fesr-emilia-romagna-2021-2027/1223/20430/20607" target="_blank" rel="noopener noreferrer" class="freelance-link" aria-label="Vedi progetto">
-                            <i data-lucide="external-link"></i>
-                        </a>
-                    </div>
-                    <div class="freelance-body">
-                        <div class="freelance-caption"><span class="freelance-client" data-it="Università di Bologna" data-en="University of Bologna">Università di Bologna</span><span class="freelance-year">2025</span></div>
-                    <h3>Discov.er</h3>
-                    <p data-it="Pipeline ML per simulazione e previsione di dati ambientali nel progetto DISCOV.ER. API FastAPI con autenticazione via API key, ingestion schedulata, training/prediction service, storage SQLite/SQLAlchemy, deployment systemd su Debian e stack scientifico Pandas, NumPy, PyTorch/Darts, SciPy e UTide." data-en="ML pipeline for environmental-data simulation and forecasting in the DISCOV.ER project. FastAPI API with API-key authentication, scheduled ingestion, training/prediction services, SQLite/SQLAlchemy storage, systemd deployment on Debian and scientific stack with Pandas, NumPy, PyTorch/Darts, SciPy and UTide.">Pipeline ML per simulazione e previsione di dati ambientali nel progetto DISCOV.ER. API FastAPI con autenticazione via API key, ingestion schedulata, training/prediction service, storage SQLite/SQLAlchemy, deployment systemd su Debian e stack scientifico Pandas, NumPy, PyTorch/Darts, SciPy e UTide.</p>
-                    <div class="freelance-tech">
-                        <span>FastAPI</span>
-                        <span>Python</span>
-                        <span>PyTorch</span>
-                        <span>Darts</span>
-                        <span>Pandas</span>
-                        <span>NumPy</span>
-                        <span>SQLAlchemy</span>
-                        <span>APScheduler</span>
-                        <span>systemd</span>
-                        <span>API Gateway</span>
-                    </div>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!-- Education Section -->
-        <section class="section reveal" aria-labelledby="education-heading">
-            <h2 id="education-heading" class="section-title" data-it="Formazione e credenziali" data-en="Education and credentials">Formazione e credenziali</h2>
-
-            <div class="timeline reveal-stagger">
-                <article class="timeline-item">
-                    <div class="timeline-marker edu"></div>
-                    <div class="timeline-content">
-                        <h3 data-it="Iscritto all’Albo degli Ingegneri" data-en="Registered engineer">Iscritto all’Albo degli Ingegneri</h3>
-                        <p class="timeline-company">Ordine degli Ingegneri della Provincia di Bologna</p>
-                        <p class="timeline-desc"><a href="https://bologna.ordingegneri.it/ordine/albo/" data-it="Consulta l’Albo ufficiale" data-en="View the official register">Consulta l’Albo ufficiale</a></p>
-                    </div>
-                </article>
-
-                <article class="timeline-item">
-                    <div class="timeline-marker edu"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2022 — 2025</span>
-                        <h3 data-it="Laurea Magistrale in Ingegneria e Scienze Informatiche" data-en="Master's Degree in Computer Science and Engineering">Laurea Magistrale in Ingegneria e Scienze Informatiche</h3>
-                        <p class="timeline-company">Università di Bologna — <strong>110L</strong></p>
-                        <p class="timeline-desc"><span data-it="Focus su sistemi distribuiti, architetture software, machine learning. Tesi su simulazioni cloud distribuite." data-en="Focus on distributed systems, software architecture, machine learning. Thesis on distributed cloud simulations.">Focus su sistemi distribuiti, architetture software, machine learning. Tesi su simulazioni cloud distribuite.</span> <a href="https://amslaurea.unibo.it/id/eprint/34457/" target="_blank" rel="noopener noreferrer" data-it="Leggi la tesi magistrale" data-en="Read master's thesis">Leggi la tesi magistrale</a>.</p>
-                    </div>
-                </article>
-                
-                <article class="timeline-item">
-                    <div class="timeline-marker edu"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2023</span>
-                        <h3 data-it="Erasmus+ — Master in Data Science" data-en="Erasmus+ — Master's in Data Science">Erasmus+ — Master in Data Science</h3>
-                        <p class="timeline-company">UPC Barcelona</p>
-                        <p class="timeline-desc" data-it="Business Intelligence, Data Mining, Cybersecurity." data-en="Business Intelligence, Data Mining, Cybersecurity.">Business Intelligence, Data Mining, Cybersecurity.</p>
-                    </div>
-                </article>
-                
-                <article class="timeline-item">
-                    <div class="timeline-marker edu"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2019 — 2022</span>
-                        <h3 data-it="Laurea Triennale in Ingegneria e Scienze Informatiche" data-en="Bachelor's Degree in Computer Science and Engineering">Laurea Triennale in Ingegneria e Scienze Informatiche</h3>
-                        <p class="timeline-company">Università di Bologna — <strong>103</strong></p>
-                        <p class="timeline-desc"><span data-it="Tesi su LoRa Mesh per comunicazione IoT. Pubblicazione IEEE CCNC 2023." data-en="Thesis on LoRa Mesh for IoT communication. IEEE CCNC 2023 publication.">Tesi su LoRa Mesh per comunicazione IoT. Pubblicazione IEEE CCNC 2023.</span> <a href="https://amslaurea.unibo.it/id/eprint/26462/" target="_blank" rel="noopener noreferrer" data-it="Leggi la tesi triennale" data-en="Read bachelor's thesis">Leggi la tesi triennale</a>.</p>
-                    </div>
-                </article>
-            </div>
-        </section>
+                </div>
+            </section>
+            <footer class="journey-footer">
+                <a href="https://bologna.ordingegneri.it/ordine/albo/" data-it="Iscritto all’Albo degli Ingegneri di Bologna" data-en="Registered with the Order of Engineers in Bologna">Iscritto all’Albo degli Ingegneri di Bologna</a>
+                <button class="btn btn-secondary" type="button" id="openCvModal">
+                    <i data-lucide="file-text" aria-hidden="true"></i>
+                    <span data-it="Scarica CV" data-en="Download CV">Scarica CV</span>
+                </button>
+            </footer>
+        </div>
 
         <section class="section reveal" aria-labelledby="research-heading">
             <h2 id="research-heading" class="section-title" data-it="Ricerca" data-en="Research">Ricerca</h2>
@@ -858,31 +684,164 @@
         </section>
 
         <!-- Tech Stack Section -->
-        <section class="section reveal" aria-labelledby="tech-heading">
-            <h2 id="tech-heading" class="section-title" data-it="Stack Tecnologico" data-en="Tech Stack">Stack Tecnologico</h2>
-
-            <div class="tech-grid reveal-stagger">
-                <div class="tech-category">
-                    <h3 data-it="Linguaggi" data-en="Languages">Linguaggi</h3>
-                    <div class="tech-tags">
-                        <span>Java</span><span>Kotlin</span><span>Go</span><span>Python</span><span>Scala</span><span>TypeScript</span><span>C++</span><span>Dart</span>
+        <section class="section reveal tech-stack" aria-labelledby="tech-heading">
+            <h2 id="tech-heading" class="section-title" data-it="Stack tecnologico" data-en="Tech stack">Stack tecnologico</h2>
+            <div class="stack-grid reveal-stagger">
+                <article class="stack-card">
+                    <header class="stack-card-header">
+                        <i data-lucide="code-2" aria-hidden="true"></i>
+                        <h3 data-it="Backend e API" data-en="Backend and APIs">Backend e API</h3>
+                    </header>
+                    <p data-it="Servizi applicativi, API REST documentate e logica di dominio." data-en="Application services, documented REST APIs and domain logic.">Servizi applicativi, API REST documentate e logica di dominio.</p>
+                    <ul class="stack-tags">
+                        <li>Java</li>
+                        <li>Go</li>
+                        <li>Scala</li>
+                        <li>Spring Boot</li>
+                        <li>Micronaut</li>
+                        <li>FastAPI</li>
+                        <li>Node.js</li>
+                        <li>OpenAPI</li>
+                    </ul>
+                    <div class="stack-cases">
+                        <a href="#project-agrimercati" data-it="AgriMercati" data-en="AgriMercati">AgriMercati</a>
                     </div>
-                </div>
-                <div class="tech-category">
-                    <h3 data-it="Framework" data-en="Frameworks">Framework</h3>
-                    <div class="tech-tags">
-                        <span>Spring Boot</span><span>FastAPI</span><span>Micronaut</span><span>Node.js</span><span>React</span><span>Angular</span><span>Astro</span><span>Flutter</span>
+                </article>
+                <article class="stack-card">
+                    <header class="stack-card-header">
+                        <i data-lucide="panels-top-left" aria-hidden="true"></i>
+                        <h3 data-it="Frontend web" data-en="Web frontend">Frontend web</h3>
+                    </header>
+                    <p data-it="Dashboard operative, gestionali e siti con contenuti modificabili." data-en="Operations dashboards, management software and editable websites.">Dashboard operative, gestionali e siti con contenuti modificabili.</p>
+                    <ul class="stack-tags">
+                        <li>TypeScript</li>
+                        <li>React</li>
+                        <li>Next.js</li>
+                        <li>Vue</li>
+                        <li>Nuxt</li>
+                        <li>Angular</li>
+                        <li>Astro</li>
+                        <li>Mantine</li>
+                    </ul>
+                    <div class="stack-cases">
+                        <a href="#project-dalmonte" data-it="Dalmonte" data-en="Dalmonte">Dalmonte</a>
                     </div>
-                </div>
-                <div class="tech-category">
-                    <h3>DevOps</h3>
-                    <div class="tech-tags">
-                        <span>Docker</span><span>Kubernetes</span><span>Docker Swarm</span><span>Traefik</span><span>Keycloak</span><span>RabbitMQ</span><span>Grafana</span><span>GitHub Actions</span>
+                </article>
+                <article class="stack-card">
+                    <header class="stack-card-header">
+                        <i data-lucide="smartphone" aria-hidden="true"></i>
+                        <h3 data-it="Mobile e IoT" data-en="Mobile and IoT">Mobile e IoT</h3>
+                    </header>
+                    <p data-it="Applicazioni Android e multipiattaforma. Prototipi per reti LoRa." data-en="Native Android and cross-platform apps. Prototypes for LoRa networks.">Applicazioni Android e multipiattaforma. Prototipi per reti LoRa.</p>
+                    <ul class="stack-tags">
+                        <li>Kotlin</li>
+                        <li>Android SDK</li>
+                        <li>Flutter</li>
+                        <li>Dart</li>
+                        <li>C++</li>
+                        <li>LoRa Mesh</li>
+                    </ul>
+                    <div class="stack-cases">
+                        <a href="#project-idem" data-it="IDEM" data-en="IDEM">IDEM</a>
+                        <a href="#paper-lora" data-it="Paper LoRa Mesh" data-en="LoRa Mesh paper">Paper LoRa Mesh</a>
                     </div>
-                </div>
+                </article>
+                <article class="stack-card">
+                    <header class="stack-card-header">
+                        <i data-lucide="cloud" aria-hidden="true"></i>
+                        <h3 data-it="Cloud e DevOps" data-en="Cloud and DevOps">Cloud e DevOps</h3>
+                    </header>
+                    <p data-it="Deploy su Workers e VPS, orchestrazione e autoscaling dei container." data-en="Workers and VPS deployments, container orchestration and autoscaling.">Deploy su Workers e VPS, orchestrazione e autoscaling dei container.</p>
+                    <ul class="stack-tags">
+                        <li>Cloudflare Workers</li>
+                        <li>DigitalOcean</li>
+                        <li>Docker</li>
+                        <li>Swarm</li>
+                        <li>Kubernetes</li>
+                        <li>KEDA</li>
+                        <li>Traefik</li>
+                        <li>systemd</li>
+                    </ul>
+                    <div class="stack-cases">
+                        <a href="#dallara" data-it="Dallara" data-en="Dallara">Dallara</a>
+                    </div>
+                </article>
+                <article class="stack-card">
+                    <header class="stack-card-header">
+                        <i data-lucide="database" aria-hidden="true"></i>
+                        <h3 data-it="Database e storage" data-en="Databases and storage">Database e storage</h3>
+                    </header>
+                    <p data-it="Modelli dati relazionali, migrazioni e archivi di file." data-en="Relational data modelling, migrations and file storage.">Modelli dati relazionali, migrazioni e archivi di file.</p>
+                    <ul class="stack-tags">
+                        <li>PostgreSQL</li>
+                        <li>SQLite</li>
+                        <li>Cloudflare D1</li>
+                        <li>Cloudflare R2</li>
+                        <li>Redis</li>
+                        <li>Drizzle ORM</li>
+                        <li>SQLAlchemy</li>
+                    </ul>
+                    <div class="stack-cases">
+                        <a href="#project-aicsform" data-it="AicsForm" data-en="AicsForm">AicsForm</a>
+                    </div>
+                </article>
+                <article class="stack-card">
+                    <header class="stack-card-header">
+                        <i data-lucide="workflow" aria-hidden="true"></i>
+                        <h3 data-it="AI e pipeline dati" data-en="AI and data pipelines">AI e pipeline dati</h3>
+                    </header>
+                    <p data-it="Raccolta di dati, estrazione da PDF, validazione e modelli previsionali." data-en="Data collection, PDF extraction, validation and forecasting models.">Raccolta di dati, estrazione da PDF, validazione e modelli previsionali.</p>
+                    <ul class="stack-tags">
+                        <li>Python</li>
+                        <li>Pandas</li>
+                        <li>NumPy</li>
+                        <li>PyTorch</li>
+                        <li>Darts</li>
+                        <li>pdfplumber</li>
+                        <li>Tesseract OCR</li>
+                        <li>LLM</li>
+                    </ul>
+                    <div class="stack-cases">
+                        <a href="#project-discover" data-it="DISCOV.ER" data-en="DISCOV.ER">DISCOV.ER</a>
+                    </div>
+                </article>
+                <article class="stack-card">
+                    <header class="stack-card-header">
+                        <i data-lucide="plug" aria-hidden="true"></i>
+                        <h3 data-it="Identità e integrazioni" data-en="Identity and integrations">Identità e integrazioni</h3>
+                    </header>
+                    <p data-it="Autenticazione, messaggistica asincrona e integrazioni per i pagamenti." data-en="Authentication, asynchronous messaging and payment integrations.">Autenticazione, messaggistica asincrona e integrazioni per i pagamenti.</p>
+                    <ul class="stack-tags">
+                        <li>Keycloak</li>
+                        <li>RabbitMQ</li>
+                        <li>Kafka</li>
+                        <li>Stripe Connect</li>
+                        <li>SumUp</li>
+                    </ul>
+                    <div class="stack-cases">
+                        <a href="#project-elaria" data-it="Elaria" data-en="Elaria">Elaria</a>
+                        <a href="#project-presa-b-piu" data-it="Presa B+" data-en="Presa B+">Presa B+</a>
+                    </div>
+                </article>
+                <article class="stack-card">
+                    <header class="stack-card-header">
+                        <i data-lucide="activity" aria-hidden="true"></i>
+                        <h3 data-it="Qualità e osservabilità" data-en="Quality and observability">Qualità e osservabilità</h3>
+                    </header>
+                    <p data-it="Test automatizzati, pipeline di rilascio, metriche e dashboard." data-en="Automated testing, release pipelines, metrics and dashboards.">Test automatizzati, pipeline di rilascio, metriche e dashboard.</p>
+                    <ul class="stack-tags">
+                        <li>JUnit 5</li>
+                        <li>Cucumber</li>
+                        <li>TDD</li>
+                        <li>BDD</li>
+                        <li>GitHub Actions</li>
+                        <li>Prometheus</li>
+                        <li>Grafana</li>
+                    </ul>
+                </article>
             </div>
         </section>
-        
+
         <!-- Open Source Projects Section -->
         <section class="section reveal" aria-labelledby="projects-heading">
             <h2 id="projects-heading" class="section-title" data-it="Open Source" data-en="Open Source">Open Source</h2>
@@ -1196,6 +1155,18 @@ sitemap     https://tommasopatriti.me/sitemap.xml
         </div>
     </div>
     
+
+    <template id="journey-detail-template">
+        <div class="journey-detail">
+            <p class="journey-detail-period"></p>
+            <h4 class="journey-detail-title"></h4>
+            <p class="journey-detail-org"></p>
+            <p class="journey-detail-description"></p>
+            <ul class="journey-detail-tech"></ul>
+            <ul class="journey-detail-links"></ul>
+        </div>
+    </template>
+
     <!-- CV Generator Modal -->
     <div class="modal" id="cvModal">
         <div class="modal-content cv-modal-content">
@@ -1230,7 +1201,8 @@ sitemap     https://tommasopatriti.me/sitemap.xml
 
     <script src="analytics.js?v=20261021-contact-events-2"></script>
 <script src="script.js?v=20261103-research"></script>
-    <script src="cv-data.js"></script>
+    <script src="cv-data.js?v=20261128-experience"></script>
+    <script src="journey.js?v=9" defer></script>
     <script src="assets/vendor/jspdf.umd.min.js" defer></script>
     <script src="cv-generator.js" defer></script>
 </body>

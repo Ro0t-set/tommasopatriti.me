@@ -2082,3 +2082,55 @@ body:not(.home) .section-title { font-size: clamp(1.9rem, 3vw, 2.8rem); }
 @media (max-width: 480px) {
     .appraisal-contact .hero-links .btn { flex-basis: 100%; }
 }
+
+/* Technology grouped by the work it supports. */
+.tech-stack { container-type: inline-size; }
+.stack-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+}
+.stack-card {
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+    min-width: 0;
+    padding: clamp(1rem, 1.9cqi, 1.45rem);
+    border: 1px solid var(--border);
+    background: var(--bg-card);
+}
+.stack-card-header {
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+}
+.stack-card-header svg { flex: none; width: 1.15rem; height: 1.15rem; color: var(--accent); }
+.stack-card-header h3 {
+    font: 780 clamp(1.12rem, 1rem + .52vw, 1.45rem)/1.1 var(--font-display);
+    letter-spacing: -.025em;
+}
+.stack-card p { color: var(--text-secondary); font-size: .875rem; line-height: 1.5; }
+.stack-tags, .stack-cases { display: flex; flex-wrap: wrap; gap: .4rem .55rem; }
+.stack-tags { list-style: none; padding: 0; }
+.stack-tags li {
+    padding: .13rem .46rem;
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+    font-size: .8rem;
+    line-height: 1.5;
+}
+.stack-cases {
+    margin-top: auto;
+    padding-top: .65rem;
+    border-top: 1px solid var(--border);
+    font-size: .875rem;
+    font-weight: 600;
+}
+.stack-cases a { color: var(--accent); text-underline-offset: .18em; }
+
+@container (width < 65rem) {
+    .stack-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container (width < 32rem) {
+    .stack-grid { grid-template-columns: minmax(0, 1fr); }
+}
