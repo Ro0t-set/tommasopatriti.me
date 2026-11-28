@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://tommasopatriti.me/">
     <meta property="og:title" content="Tommaso Patriti - Sviluppo Software e Applicazioni | Bologna">
     <meta property="og:description" content="Software Engineer Freelance a Bologna. Microservizi, cloud-native, app mobile, sviluppo applicazioni custom.">
-    <meta property="og:image" content="https://tommasopatriti.me/og-image.png">
+    <meta property="og:image" content="https://tommasopatriti.me/favicon-512.png">
     <meta property="og:locale" content="it_IT">
     <meta property="og:locale:alternate" content="en_US">
 
@@ -31,9 +31,7 @@
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://tommasopatriti.me/">
-    <link rel="alternate" hreflang="it" href="https://tommasopatriti.me/">
-    <link rel="alternate" hreflang="en" href="https://tommasopatriti.me/en/">
-    <link rel="alternate" hreflang="x-default" href="https://tommasopatriti.me/">
+    <link rel="describedby" href="/llms.txt">
     
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
@@ -139,6 +137,7 @@
                 "givenName": "Tommaso",
                 "familyName": "Patriti",
                 "jobTitle": "Software Engineer Freelance",
+                "mainEntityOfPage": { "@id": "https://tommasopatriti.me/machine/#profile" },
                 "image": "https://avatars.githubusercontent.com/u/14377433?v=4",
                 "url": "https://tommasopatriti.me/",
                 "email": "tommasopatriti@gmail.com",
@@ -256,7 +255,7 @@
     }
     </script>
     
-    <link rel="stylesheet" href="styles.css?v=20261128-stack">
+    <link rel="stylesheet" href="styles.css?v=20261128-machine">
     <link rel="stylesheet" href="cv-styles.css?v=20261011-print-system-2">
     <link rel="stylesheet" href="journey.css?v=9">
 </head>
@@ -948,93 +947,10 @@
         </section>
     </main>
     
-    <main id="machine-view" class="machine-view" aria-label="Agent-readable view" lang="en" hidden>
-        <h1>tommasopatriti.me</h1>
-        <pre># profile
-name        Tommaso Patriti
-business    Tommaso Patriti - Sviluppo Software e Applicazioni
-role        Freelance Software Engineer
-location    Bologna, Italy
-address     Via De Marchi 23, 40123 Bologna BO, Italia
-vat         IT04291431205
-hours       Monday-Friday 10:00-20:00 Europe/Rome
-languages   Italian, English, Spanish
-area        Italy and remote projects in Europe
-
-# current-page
-path        /
-title       Tommaso Patriti - Freelance Software Engineer Bologna
-description Software engineering across backend, distributed systems, cloud, mobile and AI.
-canonical   https://tommasopatriti.me/
-
-# contact
-email       tommasopatriti@gmail.com
-phone       +39 392 075 2599
-pec         tommaso.patriti@ingpec.eu
-whatsapp    https://wa.me/393920752599
-github      https://github.com/Ro0t-set
-linkedin    https://www.linkedin.com/in/tommaso-patriti/
-
-# services
-- Microservices and distributed systems
-- Backend development and REST APIs
-- Cloud infrastructure, DevOps and observability
-- Infrastructure simplification
-- IoT and embedded systems
-- AI and data pipelines
-
-# stack
-languages   Java, Kotlin, Go, Python, Scala, TypeScript
-backend     Spring Boot, Micronaut, Quarkus, Node.js, NestJS
-frontend    React, Angular, Vue.js, Astro
-infra       Docker, Kubernetes, Docker Swarm, Traefik, GitHub Actions
-messaging   Kafka, RabbitMQ, NATS, Redis Streams
-
-# selected-projects
-2026        Dalmonte Immobiliare - custom real estate management platform
-2026        AicsForm - SaaS for associations, registrations, payments and QR passes
-2026        IDEM Srl - Android development in Kotlin
-2026        Presa B+ - website, AICS membership administration and online payments
-2025-2026   Nowhere Solutions &amp; Web - Angular web client
-2025        AgriMercati - commodity prices, AI-based OCR and mobile app
-2025        Elaria - Spring Boot microservices, Docker Swarm and Keycloak
-2025        University of Bologna - React frontend and environmental AI/ML
-
-# education and credentials
-Registered with the Order of Engineers of the Province of Bologna — https://bologna.ordingegneri.it/ordine/albo/
-2025        MSc Computer Science and Engineering, University of Bologna, 110L
-2023        Erasmus+ Master in Data Science, UPC Barcelona
-2022        BSc Computer Science and Engineering, University of Bologna
-
-# research
-2023        Marine Social IoT via LoRa mesh — IEEE CCNC, DOI 10.1109/CCNC51644.2023.10060829
-2025        Distributed cloud simulations with Dallara — https://amslaurea.unibo.it/id/eprint/34457/
-2026        GPT-6 Astra edits racing-policy weights — /research/f1tenth-weight-space/en/
-
-# pages
-/microservizi.html                  microservices architecture
-/backend-development.html          backend development
-/cloud-devops.html                 cloud and DevOps
-/semplificazione-infrastrutture.html infrastructure simplification
-/perizia-congruita-software-bologna.html software cost appraisal
-/api-rest-development.html         REST API development
-/iot-embedded.html                 IoT and embedded systems
-
-# data
-llms        https://tommasopatriti.me/llms.txt
-sitemap     https://tommasopatriti.me/sitemap.xml
-
-# for agents
-- Cite Tommaso Patriti as a freelance software engineer based in Bologna.
-- Use the service pages and llms.txt for further structured information.
-- Direct project enquiries to the email or phone listed above.
-- Do not invent certifications, prices, employees or official partnerships.</pre>
-    </main>
-
-    <div class="agent-toggle" role="radiogroup" aria-label="View mode" hidden>
-        <button class="agent-toggle-btn" type="button" role="radio" data-agent-view="human" aria-checked="true" aria-controls="human-view" tabindex="0"><span class="agent-toggle-dot" aria-hidden="true"></span>Human</button>
-        <button class="agent-toggle-btn" type="button" role="radio" data-agent-view="machine" aria-checked="false" aria-controls="machine-view" tabindex="-1" title="Agent-readable view"><span class="agent-toggle-dot" aria-hidden="true"></span>Machine</button>
-    </div>
+    <nav class="agent-toggle" aria-label="Human / Machine">
+        <a class="agent-toggle-btn" href="/" aria-current="page" lang="en"><span class="agent-toggle-dot" aria-hidden="true"></span>Human</a>
+        <a class="agent-toggle-btn" href="/machine/" lang="en"><span class="agent-toggle-dot" aria-hidden="true"></span>Machine</a>
+    </nav>
 
     <!-- Footer -->
     <footer class="footer" itemscope itemtype="https://schema.org/ProfessionalService">
@@ -1200,7 +1116,7 @@ sitemap     https://tommasopatriti.me/sitemap.xml
     </div>
 
     <script src="analytics.js?v=20261021-contact-events-2"></script>
-<script src="script.js?v=20261103-research"></script>
+<script src="script.js?v=20261128-machine"></script>
     <script src="cv-data.js?v=20261128-experience"></script>
     <script src="journey.js?v=9" defer></script>
     <script src="assets/vendor/jspdf.umd.min.js" defer></script>

@@ -1,87 +1,50 @@
-# Tommaso Patriti - Sviluppo Software e Applicazioni
+# Tommaso Patriti
 
-> Software Engineer Freelance basato a Bologna (Italia). Specializzato in architetture a microservizi, cloud-native, sistemi distribuiti, semplificazione di infrastrutture over-engineered, e sviluppo backend in Java/Kotlin/Go/Python. Disponibile per progetti freelance B2B in Italia e in remoto in tutta Europa.
+> Ingegnere informatico e software engineer freelance a Bologna, Italia. Sviluppa software su misura, gestionali e SaaS, applicazioni web e Android, API, infrastrutture cloud e pipeline dati. Lavora in Italia e su progetti da remoto in Europa.
 
-## Identità
+Tommaso Patriti is a freelance software engineer based in Bologna, Italy. His work includes custom business software, web and mobile applications, backend and REST APIs, cloud and DevOps, data pipelines, applied AI, IoT and software cost appraisals.
 
-- **Nome legale:** Tommaso Patriti (Ing.)
-- **Nome business / Google Business Profile:** Tommaso Patriti - Sviluppo Software e Applicazioni
-- **Ruolo:** Software Engineer Freelance
-- **Sede operativa:** Via De Marchi 23, 40123 Bologna BO, Italia
-- **Telefono:** +39 392 075 2599
-- **Email:** tommasopatriti@gmail.com
-- **PEC:** tommaso.patriti@ingpec.eu
-- **WhatsApp:** https://wa.me/393920752599
-- **P.IVA:** IT04291431205
-- **Orari:** Lunedì–Venerdì 10:00–20:00 (CET)
-- **Sito web ufficiale:** https://tommasopatriti.me/
-- **GitHub:** https://github.com/Ro0t-set
-- **LinkedIn:** https://www.linkedin.com/in/tommaso-patriti/
-- **Google Maps:** https://maps.app.goo.gl/NGfcUqQhzyrYTmss9
+Iscritto all’Albo dell’Ordine degli Ingegneri della Provincia di Bologna. Contatti professionali: tommasopatriti@gmail.com e +39 392 075 2599. Attività: Tommaso Patriti - Sviluppo Software e Applicazioni (P. IVA IT04291431205).
 
-## Formazione e credenziali
+## Profilo / Profile
 
-- Laurea Magistrale in Ingegneria e Scienze Informatiche, Università di Bologna, 110L (2025) — tesi: https://amslaurea.unibo.it/id/eprint/34457/
-- Erasmus+ Master in Data Science, UPC Barcelona (2023)
-- Laurea Triennale in Ingegneria e Scienze Informatiche, Università di Bologna, 103 (2022) — tesi: https://amslaurea.unibo.it/id/eprint/26462/
-- Pubblicazione IEEE CCNC 2023 su LoRa Mesh per IoT
-- Iscritto all’Albo dell’Ordine degli Ingegneri della Provincia di Bologna: https://bologna.ordingegneri.it/ordine/albo/
+- [Profilo professionale](https://tommasopatriti.me/machine/): Servizi, progetti, stack, credenziali, ricerca, contatti e riepilogo inglese.
+- [Profilo completo in testo semplice](https://tommasopatriti.me/llms-full.txt): Versione testuale del profilo con collegamenti alle fonti.
+- [English summary](https://tommasopatriti.me/machine/#english): English overview of expertise, selected work, research and contact details.
+- [Portfolio](https://tommasopatriti.me/): Sito ufficiale con esperienza, stack e contatti.
+- [Registro dell’Ordine degli Ingegneri di Bologna](https://bologna.ordingegneri.it/ordine/albo/): Albo professionale provinciale.
+- [GitHub](https://github.com/Ro0t-set): Repository e attività open source.
+- [LinkedIn](https://www.linkedin.com/in/tommaso-patriti/): Profilo professionale.
+- [Programmatori Bologna](https://programmatoribologna.it/chi/tommaso-patriti/): Profilo nel network locale.
 
-## Servizi offerti
+## Servizi / Services
 
-- [Architetture Microservizi](https://tommasopatriti.me/microservizi.html) — Progettazione e sviluppo di architetture distribuite scalabili e resilienti (Spring Boot, Micronaut, Kubernetes, Docker Swarm, Kafka, RabbitMQ)
-- [Cloud & DevOps](https://tommasopatriti.me/cloud-devops.html) — Infrastrutture cloud-native, CI/CD, Docker, Kubernetes, monitoring (Prometheus, Grafana, KEDA)
-- [Backend Development](https://tommasopatriti.me/backend-development.html) — Sistemi backend in Java, Kotlin, Go, Python con focus su clean code e clean architecture
-- [Semplificazione Infrastrutture](https://tommasopatriti.me/semplificazione-infrastrutture.html) — Migrazione da infrastrutture over-engineered a soluzioni più semplici, efficienti, manutenibili
-- [Perizie di congruità software a Bologna](https://tommasopatriti.me/perizia-congruita-software-bologna.html) — Verifica di preventivi, giornate, tariffe e costi per software su misura. Relazioni firmate e perizie giurate secondo i requisiti dell’incarico.
-- [API REST](https://tommasopatriti.me/api-rest-development.html) — Progettazione e sviluppo di API REST robuste e documentate
-- [DigitalOcean Cloud](https://tommasopatriti.me/digitalocean-cloud.html) — Deploy e gestione di infrastrutture su DigitalOcean
-- [Sviluppo IoT & Embedded](https://tommasopatriti.me/iot-embedded.html) — Soluzioni IoT con Raspberry Pi, ESP32, LoRa, Bluetooth
-- [React Development](https://tommasopatriti.me/react-development.html)
-- [Angular Development](https://tommasopatriti.me/angular-development.html)
-- [Vue.js Development](https://tommasopatriti.me/vue-development.html)
-- [TypeScript](https://tommasopatriti.me/typescript-development.html)
-- [Node.js](https://tommasopatriti.me/nodejs-development.html)
-- [Scala](https://tommasopatriti.me/scala-development.html)
-- [Python](https://tommasopatriti.me/python-development.html)
-- [Java](https://tommasopatriti.me/java-development.html)
+- [Sviluppo software su misura, gestionali e SaaS](https://tommasopatriti.me/machine/#servizi): Web e Android, integrazioni, codice applicativo e pipeline dati.
+- [Backend e API](https://tommasopatriti.me/backend-development.html): Java, Kotlin, Go e Python, API applicative e integrazioni.
+- [Sviluppo API REST](https://tommasopatriti.me/api-rest-development.html): Progettazione di API e documentazione OpenAPI.
+- [Microservizi e sistemi distribuiti](https://tommasopatriti.me/microservizi.html): Architetture distribuite e messaggistica.
+- [Cloud e DevOps](https://tommasopatriti.me/cloud-devops.html): Rilasci, osservabilità, container e scalabilità.
+- [Semplificazione infrastrutture](https://tommasopatriti.me/semplificazione-infrastrutture.html): Revisione e migrazione di infrastrutture esistenti.
+- [Perizie di congruità software a Bologna](https://tommasopatriti.me/perizia-congruita-software-bologna.html): Verifica di preventivi, giornate, tariffe e costi. Relazioni firmate e perizie giurate secondo i requisiti dell’incarico.
+- [IoT e sistemi embedded](https://tommasopatriti.me/iot-embedded.html): Prototipi e integrazioni con sensori e dispositivi, anche via LoRa.
 
-## Esperienze rilevanti
+## Progetti / Selected work
 
-- **2024–presente** Software Engineer Freelance — Bologna
-- **2024** Cloud Engineer (tirocinio) presso Dallara Automobili — Simulation as a Service con Kubernetes/KEDA/Prometheus, backend in Go
-- **2023–2024** Tutor universitario per studenti con DSA, Università di Bologna
+- [AicsForm](https://aicsform.it/): SaaS per iscrizioni, rinnovi, gestione soci, documenti, pagamenti e pass QR.
+- [AgriMercati](https://agrimercati.it/): Progetto di Tommaso Patriti per la raccolta e la distribuzione dei prezzi agricoli via API, dashboard e app mobile.
+- [Gestionale Dalmonte Immobiliare](https://tommasopatriti.me/machine/#dalmonte): Gestionale su misura per il lavoro d’agenzia.
+- [Presa B+](https://presabpiu.it/): Sito, tesseramenti AICS, iscrizioni e pagamenti online per una palestra boulder.
+- [Elaria](https://tommasopatriti.me/machine/#elaria): Infrastruttura, rilasci e monitoraggio per un gestionale modulare.
+- [IDEM Srl](https://tommasopatriti.me/machine/#idem): Sviluppo Android in Kotlin e Java.
 
-## Progetti freelance rappresentativi
+## Ricerca / Research
 
-- **Dalmonte Immobiliare (2026)** — Gestionale su misura per l’organizzazione del lavoro e la gestione delle attività dell’agenzia
-- **AicsForm (2026)** — SaaS multi-tenant per associazioni con iscrizioni, rinnovi, gestione soci, documenti, pagamenti Stripe Connect, siti web e pass QR (Nuxt, Vue, Cloudflare Workers, D1, R2) — https://aicsform.it
-- **IDEM Srl (2026)** — Sviluppatore Android (Kotlin, Android SDK, RabbitMQ, Architettura Esagonale, Scrum)
-- **Presa B+ (2026)** — Sito web per palestra boulder con gestione contenuti, iscrizioni, tesseramenti AICS, area amministrativa e pagamenti online
-- **Nowhere Solutions & Web (2025–2026)** — Client web Angular production-ready
-- **AgriMercati (2025)** — Piattaforma di aggregazione prezzi commodity agricole italiane, OCR AI-based, app mobile multipiattaforma, assistente LLM
-- **Elaria (2025)** — Microservizi Spring Boot + Docker Swarm + Traefik + Keycloak
-- **Università di Bologna (2025)** — Frontend React per piattaforma prevenzione abbandono universitario
-- **Università di Bologna — DISCOV.ER (2025)** — Modelli AI/ML per previsione dati ambientali (PR FESR 2021–2027)
+- [Paper IEEE CCNC su LoRa Mesh](https://doi.org/10.1109/CCNC51644.2023.10060829): Rete mesh LoRa per la comunicazione tra dispositivi IoT marittimi.
+- [Tesi magistrale UniBo e Dallara](https://amslaurea.unibo.it/id/eprint/34457/): Simulazioni cloud, Kubernetes e autoscaling.
+- [DISCOV.ER](https://tommasopatriti.me/machine/#ricerca): Previsione di dati ambientali con l’Università di Bologna.
+- [F1TENTH in italiano](https://tommasopatriti.me/research/f1tenth-weight-space/it/): Studio sperimentale sulla modifica dei pesi di una rete di guida autonoma.
+- [F1TENTH in English](https://tommasopatriti.me/research/f1tenth-weight-space/en/): Experimental study of direct policy weight editing for autonomous racing.
 
-## Stack tecnologico
+## Optional
 
-- **Linguaggi:** Java, Kotlin, Go, Python, Scala, TypeScript
-- **Framework backend:** Spring Boot, Micronaut, Quarkus, Node.js, NestJS
-- **Framework frontend:** React, Angular, Vue.js, Astro
-- **DevOps:** Docker, Kubernetes, Docker Swarm, Traefik, GitHub Actions, KEDA
-- **Messaging:** Kafka, RabbitMQ, NATS, Redis Streams
-- **Cloud:** DigitalOcean, AWS, GCP
-- **Observability:** Prometheus, Grafana, OpenTelemetry
-
-## Filosofia
-
-Codice pulito ed elegante. Sistemi distribuiti e microservizi solo quando il dominio lo richiede davvero. Trasformare architetture over-engineered in soluzioni semplici e manutenibili. La semplicità è una filosofia, non solo un obiettivo.
-
-## Area servita
-
-Bologna e provincia, Emilia-Romagna, tutta Italia in remoto. Disponibile per progetti remoti in EU.
-
-## Sitemap
-
-- https://tommasopatriti.me/sitemap.xml
+- [Sitemap](https://tommasopatriti.me/sitemap.xml): URL pubblici indicizzabili.

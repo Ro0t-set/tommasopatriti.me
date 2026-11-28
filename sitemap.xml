@@ -4,7 +4,11 @@
         <loc>https://tommasopatriti.me/</loc>
         <priority>1.0</priority>
         <changefreq>weekly</changefreq>
-        <lastmod>2026-05-19</lastmod>
+        <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+        <loc>https://tommasopatriti.me/machine/</loc>
+        <lastmod>2026-11-28</lastmod>
     </url>
     <url>
         <loc>https://tommasopatriti.me/microservizi.html</loc>
@@ -104,7 +108,7 @@
         <loc>https://tommasopatriti.me/llms.txt</loc>
         <priority>0.5</priority>
         <changefreq>monthly</changefreq>
-        <lastmod>2026-05-19</lastmod>
+        <lastmod>2026-11-28</lastmod>
     </url>
     <url><loc>https://tommasopatriti.me/research/f1tenth-weight-space/</loc><lastmod>2026-11-03</lastmod></url>
     <url><loc>https://tommasopatriti.me/research/f1tenth-weight-space/it/</loc><lastmod>2026-11-03</lastmod></url>

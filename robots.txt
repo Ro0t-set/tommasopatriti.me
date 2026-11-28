@@ -5,7 +5,7 @@ User-agent: *
 Allow: /
 Disallow: /assets/logos/
 
-# AI / LLM crawlers (Whitespark 2026: AI search visibility is a formal ranking category)
+# AI crawlers and agents
 User-agent: GPTBot
 Allow: /
 
@@ -16,6 +16,12 @@ User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
 Allow: /
 
 User-agent: Claude-Web

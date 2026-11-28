@@ -1,0 +1,106 @@
+# Tommaso Patriti
+
+Profilo ufficiale / Official profile: https://tommasopatriti.me/machine/
+
+**Ingegnere informatico e software engineer freelance a Bologna.** Sviluppo software su misura, gestionali, piattaforme SaaS, applicazioni web e mobile. Mi occupo di backend, API, cloud, infrastrutture e pipeline dati, dalla progettazione al rilascio e alla manutenzione.
+
+Lavoro da Bologna con aziende e organizzazioni in Italia e su progetti da remoto in Europa. Sono iscritto all’[Albo dell’Ordine degli Ingegneri della Provincia di Bologna](https://bologna.ordingegneri.it/ordine/albo/).
+
+## Servizi di sviluppo e consulenza software
+
+- **Software su misura, gestionali e SaaS** — Strumenti per sostituire flussi manuali e gestire utenti, permessi, documenti, iscrizioni, pagamenti e operazioni interne. Esempi nel portfolio sono AicsForm e il gestionale di Dalmonte Immobiliare.
+- **[Backend e integrazioni](https://tommasopatriti.me/backend-development.html)** — Progettazione di servizi applicativi, [API REST documentate con OpenAPI](https://tommasopatriti.me/api-rest-development.html), autenticazione, code di messaggi e collegamenti a servizi esterni.
+- **[Cloud, DevOps e osservabilità](https://tommasopatriti.me/cloud-devops.html)** — Distribuzione e gestione di applicazioni, automazione dei rilasci, monitoraggio e scalabilità. Mi occupo anche di [semplificare infrastrutture esistenti](https://tommasopatriti.me/semplificazione-infrastrutture.html) e di progettare [architetture distribuite](https://tommasopatriti.me/microservizi.html) quando i requisiti lo richiedono.
+- **Applicazioni web e Android** — Interfacce per dashboard e strumenti operativi con [React](https://tommasopatriti.me/react-development.html), [Angular](https://tommasopatriti.me/angular-development.html) o [Vue](https://tommasopatriti.me/vue-development.html). Sviluppo Android nativo in Kotlin e Java.
+- **Pipeline dati, OCR e AI applicata** — Acquisizione e normalizzazione di dati, estrazione da PDF, validazione automatica, modelli previsionali e integrazione di LLM in applicazioni e processi esistenti.
+- **[IoT e sistemi embedded](https://tommasopatriti.me/iot-embedded.html)** — Prototipi e integrazioni con dispositivi e sensori, anche via LoRa, ESP32 e Raspberry Pi.
+- **[Perizie di congruità dei costi software](https://tommasopatriti.me/perizia-congruita-software-bologna.html)** — Verifica tecnico-economica di preventivi, attività, giornate, tariffe e costi di sviluppo, licenze, cloud e manutenzione. Relazioni firmate e perizie giurate secondo i requisiti del singolo incarico.
+
+Approfondimenti su [TypeScript](https://tommasopatriti.me/typescript-development.html), [Node.js](https://tommasopatriti.me/nodejs-development.html), [Java](https://tommasopatriti.me/java-development.html), [Python](https://tommasopatriti.me/python-development.html), [Scala](https://tommasopatriti.me/scala-development.html) e [DigitalOcean](https://tommasopatriti.me/digitalocean-cloud.html).
+
+## Progetti ed esperienza professionale
+
+### [AicsForm](https://aicsform.it/) · Piattaforma per associazioni
+
+Sviluppo di un SaaS multi-tenant per iscrizioni, rinnovi, anagrafiche soci, consensi e documenti. Integra pagamenti con Stripe Connect, siti per le associazioni e pass QR. Stack Nuxt 4, Vue 3, TypeScript, Cloudflare Workers, D1 e R2.
+
+### [Dalmonte Immobiliare](https://tommasopatriti.me/#project-dalmonte) · Gestionale su misura
+
+Sviluppo di un gestionale pensato per organizzare il lavoro e le attività quotidiane dell’agenzia immobiliare. Stack Next.js, Mantine, Cloudflare Workers, D1 e R2.
+
+### [AgriMercati](https://agrimercati.it/) · Piattaforma dati e app per i prezzi agricoli
+
+Progetto fondato da Tommaso Patriti. Raccoglie bollettini dei mercati italiani, deduplica e analizza i PDF con estrazione algoritmica, OCR e LLM di supporto, normalizza prodotti e quotazioni, quindi espone i risultati via API, dashboard e app. Stack Python, FastAPI, SQLAlchemy, pdfplumber e Tesseract. [Scheda dell’app su App Store](https://apps.apple.com/it/app/agrimercati/id6759791421).
+
+### [Elaria](https://elaria.it/) · Infrastruttura e rilasci
+
+Gestione dell’infrastruttura e dei rilasci per un gestionale modulare. Esperienza con servizi Spring Boot, deploy su Docker Swarm, reverse proxy Traefik, autenticazione Keycloak, RabbitMQ, PostgreSQL e monitoraggio Grafana.
+
+### [Presa B+](https://presabpiu.it/) · Sito e iscrizioni per una palestra boulder
+
+Sito con gestione dei contenuti, iscrizioni e pagamenti online. L’area amministrativa gestisce soci, tesseramenti AICS e pagamenti. Stack Astro, TypeScript, React, Keystatic e SumUp. Incarico concluso a maggio 2026.
+
+### [IDEM Srl](https://tommasopatriti.me/#project-idem) · Sviluppo Android
+
+Sviluppo Android in Kotlin e Java con integrazione RabbitMQ, architettura esagonale e lavoro in Scrum.
+
+### [Nowhere Solutions & Web](https://tommasopatriti.me/#project-nowhere) · Client Angular
+
+Client web per dashboard operative e flussi con autenticazione Keycloak, form reattivi, PrimeNG, grafici Chart.js e distribuzione Docker con Traefik. Incarico da novembre 2025 a febbraio 2026.
+
+### [Università di Bologna](https://tommasopatriti.me/#project-unibo-react) · Frontend React
+
+Dashboard e viste dati per una piattaforma di prevenzione dell’abbandono universitario con analytics predittivi. Sviluppo di componenti React e TypeScript, integrazione REST e visualizzazioni a supporto delle decisioni. Incarico da agosto a dicembre 2025.
+
+## Stack tecnologico
+
+- **Linguaggi** — Java, Kotlin, Go, Python, Scala, TypeScript, JavaScript, C++ e Dart.
+- **Backend e API** — Spring Boot, FastAPI, Node.js, NestJS, Micronaut, Quarkus, REST e OpenAPI.
+- **Web e mobile** — React, Next.js, Angular, Vue 3, Nuxt, Astro, Android SDK e Flutter.
+- **Database e messaggistica** — PostgreSQL, SQLite, Cloudflare D1, Redis, RabbitMQ e Kafka.
+- **Cloud, build e osservabilità** — Cloudflare Workers e R2, DigitalOcean, Docker, Docker Swarm, Kubernetes, KEDA, Traefik, GitHub Actions, Terraform, Prometheus e Grafana.
+- **Identità e pagamenti** — Keycloak, Stripe Connect e SumUp.
+- **Dati, OCR e machine learning** — Pandas, NumPy, PyTorch, Darts, pdfplumber, Tesseract e API LLM.
+
+## Ricerca e pubblicazioni
+
+- **2026 · Guida autonoma F1TENTH.** Studio sperimentale sulla modifica diretta dei pesi di una policy già addestrata con GPT-6 Astra. Su 210 partenze simulate, i giri completati sono passati da 167 a 180 e le collisioni da 43 a 30 nelle condizioni dello studio. [Studio in italiano](https://tommasopatriti.me/research/f1tenth-weight-space/it/) · [English study](https://tommasopatriti.me/research/f1tenth-weight-space/en/).
+- **2025–2026 · DISCOV.ER, Università di Bologna, CIRI ICT.** Pipeline e modelli per la simulazione e la previsione di dati ambientali, con FastAPI, Python, PyTorch e Darts. Validazione su dati del Parco del Delta del Po. [Scheda del progetto PR FESR](https://www.unibo.it/it/ricerca/progetti-e-iniziative/pr-fesr-emilia-romagna-2021-2027/1223/20430/20607).
+- **2024–2025 · Simulazioni cloud con Dallara.** Tirocinio presso Dallara Automobili nel 2024 e tesi magistrale nel 2025. Prototipo per l’esecuzione di simulazioni in coda, backend Go e autoscaling con Kubernetes, KEDA e Prometheus. [Tesi magistrale nell’archivio UniBo](https://amslaurea.unibo.it/id/eprint/34457/).
+- **2023 · A LoRa-mesh based system for marine Social IoT.** Paper di Tommaso Patriti, Silvia Mirri e Roberto Girau pubblicato negli atti di IEEE CCNC. Rete mesh LoRa per la comunicazione tra dispositivi marittimi. [Scheda IRIS UniBo](https://cris.unibo.it/handle/11585/942500) · [DOI 10.1109/CCNC51644.2023.10060829](https://doi.org/10.1109/CCNC51644.2023.10060829).
+
+## Formazione e credenziali
+
+- Iscritto all’[Albo dell’Ordine degli Ingegneri della Provincia di Bologna](https://bologna.ordingegneri.it/ordine/albo/).
+- 2025 · Laurea magistrale in Ingegneria e Scienze Informatiche, Università di Bologna, 110 e lode.
+- 2023 · Erasmus+ in Data Science presso la Universitat Politècnica de Catalunya (UPC Barcelona).
+- 2022 · Laurea triennale in Ingegneria e Scienze Informatiche, Università di Bologna. [Tesi triennale su LoRa Mesh per l’IoT](https://amslaurea.unibo.it/id/eprint/26462/).
+- 2023–2024 · Tutor universitario per il supporto alla didattica a studenti con DSA presso l’Università di Bologna.
+
+## Progetti open source
+
+- [piper-kt](https://github.com/zucchero-sintattico/piper-kt) · Applicazione di chat in Kotlin con architettura a microservizi.
+- [piperchat](https://github.com/zucchero-sintattico/piperchat) · Chat in TypeScript con WebRTC.
+- [Jhaturanga](https://github.com/zucchero-sintattico/OOP20-Jhaturanga) · Gioco di scacchi in Java.
+- [ScafiWeb3](https://github.com/Ro0t-set/PPS-24-ScafiWeb3) · Framework 3D per la programmazione aggregata in Scala.
+
+## Contatti professionali
+
+- **Attività** — Tommaso Patriti - Sviluppo Software e Applicazioni · P. IVA IT04291431205.
+- **Sede e orari** — Via De Marchi 23, 40123 Bologna (BO), Italia. Lunedì–venerdì, 10:00–20:00, ora di Roma. [Scheda su Google Maps](https://maps.app.goo.gl/NGfcUqQhzyrYTmss9).
+- **Email** — [tommasopatriti@gmail.com](mailto:tommasopatriti@gmail.com)
+- **Telefono e WhatsApp** — [+39 392 075 2599](tel:+393920752599) · [Apri WhatsApp](https://wa.me/393920752599).
+- **PEC** — [tommaso.patriti@ingpec.eu](mailto:tommaso.patriti@ingpec.eu)
+- **Profili pubblici** — [GitHub · Ro0t-set](https://github.com/Ro0t-set) · [LinkedIn · Tommaso Patriti](https://www.linkedin.com/in/tommaso-patriti/) · [Programmatori Bologna · Tommaso Patriti](https://programmatoribologna.it/chi/tommaso-patriti/).
+
+Per un preventivo, descrivi il risultato che ti serve, il software già in uso e le scadenze. Per una perizia, indica anche se devi approvare un preventivo, verificare spese già sostenute o rispettare i requisiti di un bando.
+
+## English summary
+
+Tommaso Patriti is a freelance software engineer based in Bologna, Italy, registered with the local Order of Engineers. He works across Italy and on remote engagements in Europe. His services include custom business software, multi-tenant SaaS, web and Android development, backend and REST APIs, cloud infrastructure, DevOps, infrastructure simplification, data pipelines, OCR, applied AI, IoT and software cost appraisals.
+
+Selected work includes [AicsForm](https://tommasopatriti.me/machine/#aicsform) for association membership and Stripe payments, [Dalmonte Immobiliare](https://tommasopatriti.me/machine/#dalmonte) for real estate operations, [AgriMercati](https://tommasopatriti.me/machine/#agrimercati) for agricultural price data and mobile apps, [Elaria](https://tommasopatriti.me/machine/#elaria) for infrastructure and releases, [Presa B+](https://tommasopatriti.me/machine/#presa-b-piu) for online membership and payments, and [IDEM Srl](https://tommasopatriti.me/machine/#idem) for native Android development.
+
+He holds a master’s degree in Computer Science and Engineering from the University of Bologna. Research includes [LoRa mesh networking at IEEE CCNC](https://doi.org/10.1109/CCNC51644.2023.10060829), [distributed simulation with Dallara](https://amslaurea.unibo.it/id/eprint/34457/), environmental forecasting at the University of Bologna, and an [experimental study of direct weight editing for F1TENTH autonomous racing](https://tommasopatriti.me/research/f1tenth-weight-space/en/).
+
+For project enquiries, email [tommasopatriti@gmail.com](mailto:tommasopatriti@gmail.com) or call [+39 392 075 2599](tel:+393920752599).
