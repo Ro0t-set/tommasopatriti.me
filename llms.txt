@@ -30,18 +30,18 @@ Iscritto all’Albo dell’Ordine degli Ingegneri della Provincia di Bologna. Co
 
 ## Progetti / Selected work
 
-- [AicsForm](https://aicsform.it/): SaaS per iscrizioni, rinnovi, gestione soci, documenti, pagamenti e pass QR.
-- [AgriMercati](https://agrimercati.it/): Progetto di Tommaso Patriti per la raccolta e la distribuzione dei prezzi agricoli via API, dashboard e app mobile.
-- [Gestionale Dalmonte Immobiliare](https://tommasopatriti.me/machine/#dalmonte): Gestionale su misura per il lavoro d’agenzia.
-- [Presa B+](https://presabpiu.it/): Sito, tesseramenti AICS, iscrizioni e pagamenti online per una palestra boulder.
-- [Elaria](https://tommasopatriti.me/machine/#elaria): Infrastruttura, rilasci e monitoraggio per un gestionale modulare.
-- [IDEM Srl](https://tommasopatriti.me/machine/#idem): Sviluppo Android in Kotlin e Java.
+- [AicsForm](https://aicsform.it/): Iscrizioni, soci e pagamenti per le associazioni.
+- [AgriMercati](https://agrimercati.it/): Prezzi e listini dei mercati agricoli.
+- [Dalmonte Immobiliare](https://tommasopatriti.me/machine/#dalmonte)
+- [Presa B+](https://presabpiu.it/): Sito, iscrizioni e pagamenti per una palestra di arrampicata.
+- [Elaria](https://tommasopatriti.me/machine/#elaria): Infrastruttura e rilasci per un gestionale.
+- [IDEM Srl](https://tommasopatriti.me/machine/#idem)
 
 ## Ricerca / Research
 
 - [Paper IEEE CCNC su LoRa Mesh](https://doi.org/10.1109/CCNC51644.2023.10060829): Rete mesh LoRa per la comunicazione tra dispositivi IoT marittimi.
-- [Tesi magistrale UniBo e Dallara](https://amslaurea.unibo.it/id/eprint/34457/): Simulazioni cloud, Kubernetes e autoscaling.
-- [DISCOV.ER](https://tommasopatriti.me/machine/#ricerca): Previsione di dati ambientali con l’Università di Bologna.
+- [Tesi magistrale UniBo e Dallara](https://amslaurea.unibo.it/id/eprint/34457/)
+- [DISCOV.ER](https://tommasopatriti.me/machine/#ricerca)
 - [F1TENTH in italiano](https://tommasopatriti.me/research/f1tenth-weight-space/it/): Studio sperimentale sulla modifica dei pesi di una rete di guida autonoma.
 - [F1TENTH in English](https://tommasopatriti.me/research/f1tenth-weight-space/en/): Experimental study of direct policy weight editing for autonomous racing.
 

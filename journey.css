@@ -89,6 +89,14 @@
 .journey-end { position: relative; min-height: 4rem; }
 .journey-end .journey-year { top: .4rem; }
 
+.journey-collaborations { margin-block: 1.25rem; }
+.journey-collaborations ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1.35rem;
+    padding-inline-start: 1.2rem;
+}
+
 .journey-card {
     position: relative;
     grid-row: var(--row);
@@ -111,10 +119,10 @@
     color: var(--text-primary);
     font: inherit;
     text-align: left;
-    cursor: pointer;
     list-style: none;
     border-radius: inherit;
 }
+summary.journey-node { cursor: pointer; }
 .journey-node::-webkit-details-marker { display: none; }
 .journey-card.is-left > .journey-node { flex-direction: row-reverse; text-align: right; }
 .journey-card::before {
@@ -129,7 +137,7 @@
 .journey-card.is-right::before { right: 100%; }
 .journey-card[data-state="maintained"]::before { border-top: 2px dashed var(--track); }
 .journey-card:is(:hover, :focus-within, [open]) { border-color: var(--track-line); }
-.journey-node:is(:hover, :focus-visible) .journey-name { text-decoration: underline; text-underline-offset: .17em; }
+summary.journey-node:is(:hover, :focus-visible) .journey-name { text-decoration: underline; text-underline-offset: .17em; }
 .journey-node:focus-visible { outline-color: var(--track); }
 .journey-toggle {
     display: grid;

@@ -41,14 +41,12 @@ const CV_DATA = {
                     date: { it: "Mag 2025 — Apr 2026", en: "May 2025 — Apr 2026" },
                     title: { it: "Collaboratore di ricerca", en: "Research Collaborator" },
                     company: { it: "Università di Bologna — CIRI ICT", en: "University of Bologna — CIRI ICT" },
-                    description: { it: "Progetto di ricerca industriale strategica DISCOV.ER (PR FESR 2021-2027). Sviluppo di pipeline dati e modelli previsionali per dati ambientali con Python, Pandas/NumPy, PyTorch/Darts, FastAPI, scheduler e validazione su dataset del Parco del Delta del Po.", en: "Strategic industrial research project DISCOV.ER (PR FESR 2021-2027). Development of data pipelines and forecasting models for environmental data with Python, Pandas/NumPy, PyTorch/Darts, FastAPI, schedulers and validation on Po Delta Park datasets." },
                     logo: "assets/logos/unibo.png"
                 },
                 {
                     date: { it: "Lug 2024 — Nov 2024", en: "Jul 2024 — Nov 2024" },
                     title: { it: "Cloud Engineer — Tirocinio", en: "Cloud Engineer — Internship" },
                     company: "Dallara Automobili",
-                    description: { it: "Sistema Simulation as a Service a microservizi per workload di simulazione. Studio e prototipazione di autoscaling Kubernetes con KEDA e Prometheus, backend in Go e principi di clean architecture.", en: "Microservices-based Simulation as a Service for simulation workloads. Research and prototyping of Kubernetes autoscaling with KEDA and Prometheus, Go backend and clean architecture principles." },
                     logo: "assets/logos/dallara.svg"
                 },
                 {
@@ -97,76 +95,47 @@ const CV_DATA = {
             type: "projects",
             items: [
                 {
-                    date: { it: "10 mar 2026 — Presente", en: "10 Mar 2026 — Present" },
-                    title: { it: "Gestionale immobiliare", en: "Real estate management platform" },
-                    client: "Dalmonte Immobiliare",
-                    description: { it: "Sviluppo di un gestionale su misura per Dalmonte Immobiliare, pensato per semplificare l’organizzazione del lavoro e la gestione delle attività dell’agenzia.", en: "Development of a custom management platform for Dalmonte Immobiliare, designed to simplify work organisation and the agency’s daily operations." },
-                    tech: ["Next.js", "Mantine", "Cloudflare Workers", "D1", "R2"],
-                    logo: "assets/logos/dalmonte.png"
+                    title: "Dalmonte Immobiliare"
                 },
                 {
                     date: "2026",
                     title: { it: "SaaS per la gestione delle associazioni", en: "SaaS for association management" },
                     client: "AicsForm",
-                    description: { it: "Piattaforma SaaS multi-tenant per associazioni: iscrizioni e rinnovi, gestione soci, consensi e documenti, pagamenti con Stripe Connect, siti web delle associazioni e pass QR.", en: "Multi-tenant SaaS platform for associations: registrations and renewals, member management, consents and documents, Stripe Connect payments, association websites and QR passes." },
-                    tech: ["Nuxt 4", "Vue 3", "TypeScript", "Cloudflare Workers", "D1", "R2", "Stripe Connect", "Drizzle ORM"],
+                    description: { it: "Iscrizioni, soci e pagamenti per le associazioni.", en: "Registrations, members and payments for associations." },
                     logo: "assets/logos/aicsform.svg"
                 },
                 {
-                    date: { it: "Apr 2026 — Presente", en: "Apr 2026 — Present" },
-                    title: { it: "Sviluppatore Android", en: "Android Developer" },
-                    client: "IDEM Srl",
-                    description: { it: "Sviluppo Android in Kotlin/Java con integrazione RabbitMQ, architettura esagonale e lavoro in Scrum.", en: "Android development in Kotlin/Java with RabbitMQ integration, hexagonal architecture and Scrum delivery." },
-                    logo: "assets/logos/idem.png",
-                    tech: ["Android SDK", "Kotlin", "Java", "RabbitMQ", { it: "Architettura Esagonale", en: "Hexagonal Architecture" }, "Scrum"]
+                    title: "IDEM Srl"
                 },
                 {
                     date: { it: "Fino a mag 2026", en: "Through May 2026" },
                     title: { it: "Sito web, tesseramenti AICS e pagamenti online", en: "Website, AICS memberships and online payments" },
                     client: { it: "Presa B+ — Palestra Boulder", en: "Presa B+ — Bouldering Gym" },
-                    description: { it: "Sito web per palestra boulder con gestione dei contenuti, iscrizioni e pagamenti online. Include un’area amministrativa per gestire soci, tesseramenti AICS e pagamenti.", en: "Website for a bouldering gym with content management, registrations and online payments. Includes an admin area to manage members, AICS memberships and payments." },
-                    tech: ["Astro 5", "TypeScript", "React", "Tailwind CSS", "Keystatic CMS", "Markdoc", "Cloudflare", "D3 Delaunay", "SumUp", { it: "Pagamenti online", en: "Online Payments" }, "AICS", "SEO", "i18n"],
+                    description: { it: "Sito, iscrizioni e pagamenti per una palestra di arrampicata.", en: "Website, registrations and payments for a climbing gym." },
                     logo: "assets/logos/presabpiu.svg"
                 },
                 {
                     date: { it: "Gen 2026 — Presente", en: "Jan 2026 — Present" },
                     title: "AgriMercati",
                     client: { it: "AgriMercati — Fondatore", en: "AgriMercati — Founder" },
-                    description: { it: "Piattaforma per acquisire, normalizzare e distribuire prezzi delle commodity agricole italiane. Backend FastAPI con API Swagger/OpenAPI, scraping multi-mercato, download e deduplica PDF, parsing algoritmico con pdfplumber/Tesseract, fallback LLM OpenAI/Anthropic/Gemini, validazione automatica, tassonomia prodotti, scheduler APScheduler, dashboard e app mobile iOS/Android.", en: "Platform for acquiring, normalizing and distributing Italian agricultural commodity prices. FastAPI backend with Swagger/OpenAPI APIs, multi-market scraping, PDF download and deduplication, algorithmic parsing with pdfplumber/Tesseract, OpenAI/Anthropic/Gemini LLM fallback, automatic validation, product taxonomy, APScheduler jobs, dashboard and iOS/Android mobile app." },
-                    tech: ["FastAPI", "TypeScript", "Python", "SQLAlchemy", "pdfplumber", "Tesseract OCR", "Selenium", "OpenAI API", "Anthropic Claude", "Gemini", "APScheduler", "Swagger/OpenAPI"],
+                    description: { it: "Prezzi e listini dei mercati agricoli.", en: "Prices and reports from agricultural markets." },
                     logo: "assets/logos/agrimercati.png"
                 },
                 {
-                    date: { it: "Nov 2025 — Feb 2026", en: "Nov 2025 — Feb 2026" },
-                    title: { it: "Client Web Angular", en: "Angular Web Client" },
-                    client: "Nowhere Solutions & Web",
-                    description: { it: "Progettazione e sviluppo di client web Angular production-ready per dashboard operative e flussi utente complessi, con integrazione Keycloak, component library PrimeNG, grafici Chart.js, routing, form reattivi e build Docker/Traefik in ambiente multi-servizio.", en: "Design and development of production-ready Angular web clients for operational dashboards and complex user flows, with Keycloak integration, PrimeNG component library, Chart.js charts, routing, reactive forms and Docker/Traefik builds in a multi-service environment." },
-                    tech: ["Angular 20", "TypeScript", "PrimeNG", "Keycloak", "RxJS", "Chart.js", "Tailwind CSS", "Docker", "Traefik", "PostgreSQL"],
-                    logo: "assets/logos/nowhere.png"
+                    title: "Nowhere Solutions & Web"
                 },
                 {
-                    date: { it: "Ago 2025 — Dic 2025", en: "Aug 2025 — Dec 2025" },
-                    title: "React Frontend",
-                    client: { it: "Università di Bologna", en: "University of Bologna" },
-                    description: { it: "Frontend React per una piattaforma universitaria di prevenzione dell'abbandono basata su analytics predittivi. Implementazione di dashboard, viste dati, componenti riusabili, integrazione API, gestione stato e UX orientata al supporto decisionale.", en: "React frontend for a university dropout-prevention platform based on predictive analytics. Implemented dashboards, data views, reusable components, API integration, state management and decision-support UX." },
-                    tech: ["React", "TypeScript", "Vite", "REST API", "Dashboard", "Data Visualization", "UX", "State Management"],
-                    logo: "assets/logos/unibo.png"
+                    title: "Università di Bologna"
                 },
                 {
                     date: { it: "Mag 2025 — Presente", en: "May 2025 — Present" },
                     title: "Elaria",
                     client: "Elaria",
-                    description: { it: "Gestione dell'architettura a microservizi e dell'orchestrazione cloud per un gestionale modulare. Deploy Docker Swarm con reverse proxy Traefik, identity provider Keycloak, messaging RabbitMQ, servizi Spring Boot, osservabilità Grafana e procedure operative per ambienti production-like.", en: "Management of microservices architecture and cloud orchestration for a modular management platform. Docker Swarm deployment with Traefik reverse proxy, Keycloak identity provider, RabbitMQ messaging, Spring Boot services, Grafana observability and operational procedures for production-like environments." },
-                    tech: ["Spring Boot", "Docker Swarm", "Traefik", "Keycloak", "RabbitMQ", "Grafana", "PostgreSQL", "CI/CD", "Observability"],
+                    description: { it: "Infrastruttura e rilasci per un gestionale.", en: "Infrastructure and releases for a business management platform." },
                     logo: "assets/logos/elaria.png"
                 },
                 {
-                    date: { it: "Mag 2025 — Apr 2026", en: "May 2025 — Apr 2026" },
-                    title: "Discov.er",
-                    client: { it: "Università di Bologna — Progetto FESR", en: "University of Bologna — FESR Project" },
-                    description: { it: "Pipeline ML per simulazione e previsione di dati ambientali nel progetto DISCOV.ER. API FastAPI con autenticazione via API key, ingestion schedulata, training/prediction service, storage SQLite/SQLAlchemy, deployment systemd su Debian e stack scientifico Pandas, NumPy, PyTorch/Darts, SciPy e UTide.", en: "ML pipeline for environmental-data simulation and forecasting in the DISCOV.ER project. FastAPI API with API-key authentication, scheduled ingestion, training/prediction services, SQLite/SQLAlchemy storage, systemd deployment on Debian and scientific stack with Pandas, NumPy, PyTorch/Darts, SciPy and UTide." },
-                    tech: ["FastAPI", "Python", "PyTorch", "Darts", "Pandas", "NumPy", "SQLAlchemy", "APScheduler", "systemd", "Debian", "API Gateway", "ML Forecasting"],
-                    logo: "assets/logos/unibo.png"
+                    title: "DISCOV.ER"
                 }
             ]
         },
