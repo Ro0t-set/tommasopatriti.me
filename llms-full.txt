@@ -8,7 +8,7 @@ Lavoro da Bologna con aziende e organizzazioni in Italia e su progetti da remoto
 
 ## Servizi di sviluppo e consulenza software
 
-- **Software su misura, gestionali e SaaS** — Strumenti per sostituire flussi manuali e gestire utenti, permessi, documenti, iscrizioni, pagamenti e operazioni interne. Un esempio è AicsForm.
+- **Software su misura, gestionali e SaaS** — Strumenti per sostituire flussi manuali e gestire utenti, permessi, documenti, iscrizioni, pagamenti e operazioni interne. Esempi nel portfolio sono AicsForm e il gestionale di Dalmonte Immobiliare.
 - **[Backend e integrazioni](https://tommasopatriti.me/backend-development.html)** — Progettazione di servizi applicativi, [API REST documentate con OpenAPI](https://tommasopatriti.me/api-rest-development.html), autenticazione, code di messaggi e collegamenti a servizi esterni.
 - **[Cloud, DevOps e osservabilità](https://tommasopatriti.me/cloud-devops.html)** — Distribuzione e gestione di applicazioni, automazione dei rilasci, monitoraggio e scalabilità. Mi occupo anche di [semplificare infrastrutture esistenti](https://tommasopatriti.me/semplificazione-infrastrutture.html) e di progettare [architetture distribuite](https://tommasopatriti.me/microservizi.html) quando i requisiti lo richiedono.
 - **Applicazioni web e Android** — Interfacce per dashboard e strumenti operativi con [React](https://tommasopatriti.me/react-development.html), [Angular](https://tommasopatriti.me/angular-development.html) o [Vue](https://tommasopatriti.me/vue-development.html). Sviluppo Android nativo in Kotlin e Java.
@@ -20,29 +20,37 @@ Approfondimenti su [TypeScript](https://tommasopatriti.me/typescript-development
 
 ## Progetti ed esperienza professionale
 
-### [AicsForm](https://aicsform.it/)
+### [AicsForm](https://aicsform.it/) · Piattaforma per associazioni
 
-Iscrizioni, soci e pagamenti per le associazioni.
+Sviluppo di un SaaS multi-tenant per iscrizioni, rinnovi, anagrafiche soci, consensi e documenti. Integra pagamenti con Stripe Connect, siti per le associazioni e pass QR. Stack Nuxt 4, Vue 3, TypeScript, Cloudflare Workers, D1 e R2.
 
-### [Dalmonte Immobiliare](https://tommasopatriti.me/#project-dalmonte)
+### [Dalmonte Immobiliare](https://tommasopatriti.me/#project-dalmonte) · Gestionale su misura
 
-### [AgriMercati](https://agrimercati.it/)
+Sviluppo di un gestionale pensato per organizzare il lavoro e le attività quotidiane dell’agenzia immobiliare. Stack Next.js, Mantine, Cloudflare Workers, D1 e R2.
 
-Prezzi e listini dei mercati agricoli.
+### [AgriMercati](https://agrimercati.it/) · Piattaforma dati e app per i prezzi agricoli
 
-### [Elaria](https://elaria.it/)
+Progetto fondato da Tommaso Patriti. Raccoglie bollettini dei mercati italiani, deduplica e analizza i PDF con estrazione algoritmica, OCR e LLM di supporto, normalizza prodotti e quotazioni, quindi espone i risultati via API, dashboard e app. Stack Python, FastAPI, SQLAlchemy, pdfplumber e Tesseract. [Scheda dell’app su App Store](https://apps.apple.com/it/app/agrimercati/id6759791421).
 
-Infrastruttura e rilasci per un gestionale.
+### [Elaria](https://elaria.it/) · Infrastruttura e rilasci
 
-### [Presa B+](https://presabpiu.it/)
+Gestione dell’infrastruttura e dei rilasci per un gestionale modulare. Esperienza con servizi Spring Boot, deploy su Docker Swarm, reverse proxy Traefik, autenticazione Keycloak, RabbitMQ, PostgreSQL e monitoraggio Grafana.
 
-Sito, iscrizioni e pagamenti per una palestra di arrampicata.
+### [Presa B+](https://presabpiu.it/) · Sito e iscrizioni per una palestra boulder
 
-### [IDEM Srl](https://tommasopatriti.me/#project-idem)
+Sito con gestione dei contenuti, iscrizioni e pagamenti online. L’area amministrativa gestisce soci, tesseramenti AICS e pagamenti. Stack Astro, TypeScript, React, Keystatic e SumUp. Incarico concluso a maggio 2026.
 
-### [Nowhere Solutions & Web](https://tommasopatriti.me/#project-nowhere)
+### [IDEM Srl](https://tommasopatriti.me/#project-idem) · Sviluppo Android
 
-### [Università di Bologna](https://tommasopatriti.me/#project-unibo-react)
+Sviluppo Android in Kotlin e Java con integrazione RabbitMQ, architettura esagonale e lavoro in Scrum.
+
+### [Nowhere Solutions & Web](https://tommasopatriti.me/#project-nowhere) · Client Angular
+
+Client web per dashboard operative e flussi con autenticazione Keycloak, form reattivi, PrimeNG, grafici Chart.js e distribuzione Docker con Traefik. Incarico da novembre 2025 a febbraio 2026.
+
+### [Università di Bologna](https://tommasopatriti.me/#project-unibo-react) · Frontend React
+
+Dashboard e viste dati per una piattaforma di prevenzione dell’abbandono universitario con analytics predittivi. Sviluppo di componenti React e TypeScript, integrazione REST e visualizzazioni a supporto delle decisioni. Incarico da agosto a dicembre 2025.
 
 ## Stack tecnologico
 
@@ -57,8 +65,8 @@ Sito, iscrizioni e pagamenti per una palestra di arrampicata.
 ## Ricerca e pubblicazioni
 
 - **2026 · Guida autonoma F1TENTH.** Studio sperimentale sulla modifica diretta dei pesi di una policy già addestrata con GPT-6 Astra. Su 210 partenze simulate, i giri completati sono passati da 167 a 180 e le collisioni da 43 a 30 nelle condizioni dello studio. [Studio in italiano](https://tommasopatriti.me/research/f1tenth-weight-space/it/) · [English study](https://tommasopatriti.me/research/f1tenth-weight-space/en/).
-- **2025–2026 · DISCOV.ER, Università di Bologna, CIRI ICT.** [Scheda del progetto PR FESR](https://www.unibo.it/it/ricerca/progetti-e-iniziative/pr-fesr-emilia-romagna-2021-2027/1223/20430/20607).
-- **2024–2025 · Simulazioni cloud con Dallara.** [Tesi magistrale nell’archivio UniBo](https://amslaurea.unibo.it/id/eprint/34457/).
+- **2025–2026 · DISCOV.ER, Università di Bologna, CIRI ICT.** Pipeline e modelli per la simulazione e la previsione di dati ambientali, con FastAPI, Python, PyTorch e Darts. Validazione su dati del Parco del Delta del Po. [Scheda del progetto PR FESR](https://www.unibo.it/it/ricerca/progetti-e-iniziative/pr-fesr-emilia-romagna-2021-2027/1223/20430/20607).
+- **2024–2025 · Simulazioni cloud con Dallara.** Tirocinio presso Dallara Automobili nel 2024 e tesi magistrale nel 2025. Prototipo per l’esecuzione di simulazioni in coda, backend Go e autoscaling con Kubernetes, KEDA e Prometheus. [Tesi magistrale nell’archivio UniBo](https://amslaurea.unibo.it/id/eprint/34457/).
 - **2023 · A LoRa-mesh based system for marine Social IoT.** Paper di Tommaso Patriti, Silvia Mirri e Roberto Girau pubblicato negli atti di IEEE CCNC. Rete mesh LoRa per la comunicazione tra dispositivi marittimi. [Scheda IRIS UniBo](https://cris.unibo.it/handle/11585/942500) · [DOI 10.1109/CCNC51644.2023.10060829](https://doi.org/10.1109/CCNC51644.2023.10060829).
 
 ## Formazione e credenziali
@@ -91,7 +99,7 @@ Per un preventivo, descrivi il risultato che ti serve, il software già in uso e
 
 Tommaso Patriti is a freelance software engineer based in Bologna, Italy, registered with the local Order of Engineers. He works across Italy and on remote engagements in Europe. His services include custom business software, multi-tenant SaaS, web and Android development, backend and REST APIs, cloud infrastructure, DevOps, infrastructure simplification, data pipelines, OCR, applied AI, IoT and software cost appraisals.
 
-Selected work includes [AicsForm](https://aicsform.it/), [AgriMercati](https://agrimercati.it/), [Elaria](https://elaria.it/) and [Presa B+](https://presabpiu.it/).
+Selected work includes [AicsForm](https://tommasopatriti.me/machine/#aicsform) for association membership and Stripe payments, [Dalmonte Immobiliare](https://tommasopatriti.me/machine/#dalmonte) for real estate operations, [AgriMercati](https://tommasopatriti.me/machine/#agrimercati) for agricultural price data and mobile apps, [Elaria](https://tommasopatriti.me/machine/#elaria) for infrastructure and releases, [Presa B+](https://tommasopatriti.me/machine/#presa-b-piu) for online membership and payments, and [IDEM Srl](https://tommasopatriti.me/machine/#idem) for native Android development.
 
 He holds a master’s degree in Computer Science and Engineering from the University of Bologna. Research includes [LoRa mesh networking at IEEE CCNC](https://doi.org/10.1109/CCNC51644.2023.10060829), [distributed simulation with Dallara](https://amslaurea.unibo.it/id/eprint/34457/), environmental forecasting at the University of Bologna, and an [experimental study of direct weight editing for F1TENTH autonomous racing](https://tommasopatriti.me/research/f1tenth-weight-space/en/).
 

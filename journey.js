@@ -1,11 +1,11 @@
 (() => {
     const template = document.getElementById('journey-detail-template');
-    const cards = Array.from(document.querySelectorAll('details.journey-card'));
+    const cards = Array.from(document.querySelectorAll('.journey-card'));
 
     const sections = Object.fromEntries(CV_DATA.sections.map(({ key, items }) => [key, items]));
     const [, , dallara, tutor] = sections.experience;
     const [master, erasmus, bachelor] = sections.education;
-    const [, aicsform, , presa, agri, , , elaria] = sections.freelance;
+    const [dalmonte, aicsform, idem, presa, agri, nowhere, uniboReact, elaria, discover] = sections.freelance;
     const link = (url, it, en) => [{ url, label: { it, en } }];
     const website = url => link(url, 'Visita il sito', 'Visit the website');
     const entries = {
@@ -29,9 +29,21 @@
             ]
         },
         dallara: { item: dallara, links: link('https://amslaurea.unibo.it/id/eprint/34457/', 'Leggi la tesi sulle simulazioni', 'Read the thesis on simulations') },
-        'project-elaria': { item: elaria, links: website('https://elaria.it/') },
+        'project-discover': { item: discover, links: link('https://www.unibo.it/it/ricerca/progetti-e-iniziative/pr-fesr-emilia-romagna-2021-2027/1223/20430/20607', 'Il progetto su UniBo', 'The project at UniBo') },
+        'project-elaria': {
+            item: elaria,
+            links: website('https://elaria.it/'),
+            description: {
+                it: 'Ho seguito l’infrastruttura e i rilasci del gestionale, dall’autenticazione con Keycloak al monitoraggio. Il lavoro prosegue con manutenzione e aggiornamenti.',
+                en: 'I worked on the platform’s infrastructure and releases, from Keycloak authentication to monitoring. My work continues with maintenance and updates.'
+            }
+        },
+        'project-unibo-react': { item: uniboReact },
+        'project-nowhere': { item: nowhere, links: website('https://www.nowhere.it/') },
         'project-agrimercati': { item: agri, links: website('https://agrimercati.it/') },
+        'project-dalmonte': { item: dalmonte },
         'project-aicsform': { item: aicsform, links: website('https://aicsform.it/') },
+        'project-idem': { item: idem, links: website('https://idem-tech.it/') },
         'project-presa-b-piu': { item: presa, links: website('https://presabpiu.it/') }
     };
     function localized(element, value) {
@@ -61,9 +73,7 @@
         localized(panel.querySelector('.journey-detail-period'), item.date);
         localized(panel.querySelector('.journey-detail-title'), item.title);
         localized(panel.querySelector('.journey-detail-org'), item.company ?? item.client);
-        const descriptionElement = panel.querySelector('.journey-detail-description');
-        if (description) localized(descriptionElement, description);
-        else descriptionElement.remove();
+        localized(panel.querySelector('.journey-detail-description'), description);
 
         setList(panel, '.journey-detail-tech', item.tech ?? [], localized);
         setList(panel, '.journey-detail-links', links, (li, { url, label }) => {
