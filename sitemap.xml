@@ -4,7 +4,7 @@
         <loc>https://tommasopatriti.me/</loc>
         <priority>1.0</priority>
         <changefreq>weekly</changefreq>
-        <lastmod>2026-11-29</lastmod>
+        <lastmod>2026-12-10</lastmod>
     </url>
     <url>
         <loc>https://tommasopatriti.me/microservizi.html</loc>
@@ -98,7 +98,7 @@
         <loc>https://tommasopatriti.me/iot-embedded.html</loc>
         <priority>0.8</priority>
         <changefreq>monthly</changefreq>
-        <lastmod>2026-11-29</lastmod>
+        <lastmod>2026-12-10</lastmod>
     </url>
     <url><loc>https://tommasopatriti.me/research/f1tenth-weight-space/</loc><lastmod>2026-11-03</lastmod></url>
     <url><loc>https://tommasopatriti.me/research/f1tenth-weight-space/it/</loc><lastmod>2026-11-03</lastmod></url>
@@ -117,4 +117,20 @@
     <url><loc>https://tommasopatriti.me/research/f1tenth-weight-space/en/phase4/</loc><lastmod>2026-11-03</lastmod></url>
     <url><loc>https://tommasopatriti.me/research/f1tenth-weight-space/en/phase5/</loc><lastmod>2026-11-03</lastmod></url>
     <url><loc>https://tommasopatriti.me/research/f1tenth-weight-space/en/phase6/</loc><lastmod>2026-11-03</lastmod></url>
+    <url>
+        <loc>https://tommasopatriti.me/gestionali-pmi.html</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+        <loc>https://tommasopatriti.me/app-ios-android.html</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+        <loc>https://tommasopatriti.me/formazione-aziendale-ai.html</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+        <loc>https://tommasopatriti.me/integrazioni-pagamenti.html</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
 </urlset>

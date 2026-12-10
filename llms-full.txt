@@ -8,6 +8,10 @@ Lavoro da Bologna con aziende e organizzazioni in Italia e su progetti da remoto
 
 ## Servizi di sviluppo e consulenza software
 
+- [Gestionali per PMI](https://tommasopatriti.me/gestionali-pmi.html) — Software su misura per clienti, documenti, flussi operativi e report.
+- [App iOS e Android](https://tommasopatriti.me/app-ios-android.html) — Sviluppo nativo o multipiattaforma e progetti mobile come AgriMercati.
+- [Formazione aziendale sull’AI](https://tommasopatriti.me/formazione-aziendale-ai.html) — Workshop pratici su strumenti generativi, verifica dei risultati e automazioni.
+- [Integrazioni e sistemi di pagamento](https://tommasopatriti.me/integrazioni-pagamenti.html) — Stripe, SumUp, Nexi e PayPal. Collegamento con gestionali, API, webhook e riconciliazione.
 - **Software su misura, gestionali e SaaS** — Strumenti per sostituire flussi manuali e gestire utenti, permessi, documenti, iscrizioni, pagamenti e operazioni interne. Esempi nel portfolio sono AicsForm e il gestionale di Dalmonte Immobiliare.
 - **[Backend e integrazioni](https://tommasopatriti.me/backend-development.html)** — Progettazione di servizi applicativi, [API REST documentate con OpenAPI](https://tommasopatriti.me/api-rest-development.html), autenticazione, code di messaggi e collegamenti a servizi esterni.
 - **[Cloud, DevOps e osservabilità](https://tommasopatriti.me/cloud-devops.html)** — Distribuzione e gestione di applicazioni, automazione dei rilasci, monitoraggio e scalabilità. Mi occupo anche di [semplificare infrastrutture esistenti](https://tommasopatriti.me/semplificazione-infrastrutture.html) e di progettare [architetture distribuite](https://tommasopatriti.me/microservizi.html) quando i requisiti lo richiedono.

@@ -38,6 +38,10 @@
             }
         });
         
+        document.querySelectorAll('img[data-alt-it][data-alt-en]').forEach(img => {
+            img.alt = img.getAttribute(`data-alt-${lang}`);
+        });
+
         document.documentElement.lang = lang;
         updateMetaTags(lang);
         
@@ -222,7 +226,7 @@
 
         // The full scrub engine performs many layout reads and transforms per
         // frame. Mobile gets a lightweight progress update and normal page flow.
-        if (isMobileViewport() || document.body.classList.contains('poster-layout')) {
+        if (isMobileViewport() || document.body.classList.contains('portfolio-layout')) {
             let framePending = false;
 
             const updateProgress = () => {

@@ -1,4 +1,4 @@
-/* Two alternating timelines on the homepage's warm paper. */
+/* Two alternating timelines on the homepage. */
 .journey {
     --timeline-gap: clamp(5.25rem, 12cqi, 9rem);
     container-type: inline-size;
@@ -16,28 +16,26 @@
 .journey-footer .btn { flex: none; min-height: 2.75rem; }
 
 .journey-track {
-    --track: #345b4c;
-    --track-line: #779080;
-    --track-ring: #d5dcc3;
-    --card-paper: #fcf8e8;
-    --card-rule: #d5ccaa;
+    --track: var(--portfolio-violet);
+    --track-line: #887bb9;
+    --track-ring: var(--portfolio-violet-soft);
+    --card-paper: var(--portfolio-surface);
+    --card-rule: var(--portfolio-line);
     padding-block: 1.6rem 0;
     border-top: 1px solid var(--border);
     scroll-margin-top: 1rem;
 }
 .journey-track.is-work {
-    --track: #9c3416;
-    --track-line: #c97a59;
-    --track-ring: #eed0af;
-    --card-paper: #fff6e0;
-    --card-rule: #dec9a7;
+    --track: var(--portfolio-ink);
+    --track-line: #77777c;
+    --track-ring: var(--portfolio-lime);
     margin-top: 2.6rem;
 }
 .journey-track-title {
     margin-bottom: 1.5rem;
-    color: var(--track);
+    color: var(--text-primary);
     text-align: center;
-    font: 800 clamp(1.65rem, 1.25rem + 1.5vw, 2.9rem)/1.05 var(--font-display);
+    font: 650 clamp(1.65rem, 1.25rem + 1.5vw, 2.9rem)/1.05 var(--font-display);
     letter-spacing: -.035em;
 }
 .journey-timeline { position: relative; isolation: isolate; }
@@ -82,7 +80,7 @@
     padding: .3rem .62rem;
     border-radius: 99px;
     background: var(--track);
-    color: #fff9e8;
+    color: var(--portfolio-surface);
     font: 650 .86rem/1.2 var(--font-mono);
     white-space: nowrap;
 }
@@ -94,9 +92,8 @@
     grid-row: var(--row);
     min-width: 0;
     border: 1px solid var(--card-rule);
-    border-radius: .88rem;
+    border-radius: var(--portfolio-radius);
     background: var(--card-paper);
-    box-shadow: 0 .4rem 1.35rem #56371d10;
     scroll-margin-top: .75rem;
 }
 .journey-card.is-left { grid-column: 1; }
@@ -160,7 +157,7 @@
     overflow: hidden;
     border: 1px solid var(--card-rule);
     border-radius: 50%;
-    background: #fffdf3;
+    background: white;
     color: var(--track);
 }
 .journey-logo img { width: 100%; height: 100%; padding: .28rem; object-fit: contain; }
@@ -170,7 +167,7 @@
 .journey-name, .journey-role { flex: 0 0 100%; }
 .journey-name {
     color: var(--track);
-    font: 790 clamp(1.15rem, .95rem + .65vw, 1.65rem)/1.08 var(--font-display, system-ui);
+    font: 650 clamp(1.15rem, .95rem + .65vw, 1.65rem)/1.08 var(--font-display, system-ui);
     letter-spacing: -.025em;
     overflow-wrap: anywhere;
 }

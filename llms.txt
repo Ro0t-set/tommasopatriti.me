@@ -19,6 +19,10 @@ Iscritto all’Albo dell’Ordine degli Ingegneri della Provincia di Bologna. Co
 
 ## Servizi / Services
 
+- [Gestionali per PMI](https://tommasopatriti.me/gestionali-pmi.html) — Software su misura per clienti, documenti, flussi operativi e report.
+- [App iOS e Android](https://tommasopatriti.me/app-ios-android.html) — Sviluppo nativo o multipiattaforma e progetti mobile come AgriMercati.
+- [Formazione aziendale sull’AI](https://tommasopatriti.me/formazione-aziendale-ai.html) — Workshop pratici su strumenti generativi, verifica dei risultati e automazioni.
+- [Integrazioni e sistemi di pagamento](https://tommasopatriti.me/integrazioni-pagamenti.html) — Stripe, SumUp, Nexi e PayPal. Collegamento con gestionali, API, webhook e riconciliazione.
 - [Sviluppo software su misura, gestionali e SaaS](https://tommasopatriti.me/machine/#servizi): Web e Android, integrazioni, codice applicativo e pipeline dati.
 - [Backend e API](https://tommasopatriti.me/backend-development.html): Java, Kotlin, Go e Python, API applicative e integrazioni.
 - [Sviluppo API REST](https://tommasopatriti.me/api-rest-development.html): Progettazione di API e documentazione OpenAPI.

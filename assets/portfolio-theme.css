@@ -1,0 +1,15 @@
+:root {
+    --portfolio-paper: #f0f0ee;
+    --portfolio-surface: #fafaf8;
+    --portfolio-muted-surface: #e7e7e4;
+    --portfolio-ink: #171719;
+    --portfolio-secondary: #454549;
+    --portfolio-muted: #56565b;
+    --portfolio-line: #ccccc8;
+    --portfolio-violet: #5131db;
+    --portfolio-violet-soft: #e9e5ff;
+    --portfolio-lime: #ddfa64;
+    --portfolio-lime-soft: #eaf3c9;
+    --portfolio-radius: .65rem;
+    --portfolio-font: 'Inter', system-ui, sans-serif;
+}

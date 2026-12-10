@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- SEO Meta Tags -->
-    <title>Tommaso Patriti | Ingegnere software freelance a Bologna</title>
+    <title data-it="Tommaso Patriti | Ingegnere software freelance a Bologna" data-en="Tommaso Patriti | Freelance Software Engineer in Bologna">Tommaso Patriti | Ingegnere software freelance a Bologna</title>
     <meta name="description" content="Tommaso Patriti - Sviluppo Software e Applicazioni. Software Engineer Freelance a Bologna (Via De Marchi 23). Microservizi, cloud-native, app mobile. Tel. +39 392 075 2599. P.IVA 04291431205.">
     <meta name="keywords" content="sviluppo software Bologna, sviluppo applicazioni Bologna, software engineer freelance, microservizi, cloud, kubernetes, docker, java, kotlin, go, sviluppatore Bologna">
     <meta name="author" content="Tommaso Patriti">
@@ -110,6 +110,10 @@
                 "knowsAbout": ["Microservizi", "Sistemi Distribuiti", "Cloud Computing", "Kubernetes", "Docker", "Java", "Kotlin", "Go", "Python", "Scala", "TypeScript", "React", "Angular", "Vue.js", "Node.js", "Spring Boot", "FastAPI", "Flutter", "Android SDK", "IoT", "Embedded Systems", "Machine Learning", "PyTorch", "LLM", "OCR", "Tesseract", "Data Pipeline", "Keycloak", "RabbitMQ", "Traefik", "Grafana", "Sviluppo Software a Bologna", "Sviluppo Applicazioni Mobile", "API REST", "Architetture Cloud-native", "Semplificazione Infrastrutture"],
                 "knowsLanguage": ["it", "en"],
                 "makesOffer": [
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": "https://tommasopatriti.me/gestionali-pmi.html#service", "name": "Gestionali per PMI", "url": "https://tommasopatriti.me/gestionali-pmi.html"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": "https://tommasopatriti.me/app-ios-android.html#service", "name": "App iOS e Android", "url": "https://tommasopatriti.me/app-ios-android.html"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": "https://tommasopatriti.me/formazione-aziendale-ai.html#service", "name": "Formazione aziendale sull’AI", "url": "https://tommasopatriti.me/formazione-aziendale-ai.html"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": "https://tommasopatriti.me/integrazioni-pagamenti.html#service", "name": "Integrazioni e sistemi di pagamento", "url": "https://tommasopatriti.me/integrazioni-pagamenti.html"}},
                     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Architetture Microservizi", "url": "https://tommasopatriti.me/microservizi.html" } },
                     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cloud & DevOps", "url": "https://tommasopatriti.me/cloud-devops.html" } },
                     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Backend Development", "url": "https://tommasopatriti.me/backend-development.html" } },
@@ -214,7 +218,7 @@
                         "name": "Quali servizi di sviluppo software offre Tommaso Patriti?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Architetture a microservizi, cloud & DevOps (Docker, Kubernetes), backend in Java/Kotlin/Go/Python, semplificazione di infrastrutture over-engineered, sviluppo IoT/embedded e progetti frontend (React, Angular, Vue.js)."
+                            "text": "Gestionali per PMI, app iOS e Android, formazione aziendale sull’AI, perizie di congruità software, integrazioni e sistemi di pagamento, progetti IoT e sistemi embedded. Offre anche sviluppo frontend e backend, API REST e consulenza cloud e DevOps."
                         }
                     },
                     {
@@ -257,162 +261,160 @@
     
     <link rel="stylesheet" href="styles.css?v=20261128-machine">
     <link rel="stylesheet" href="cv-styles.css?v=20261011-print-system-2">
-    <link rel="stylesheet" href="journey.css?v=11">
+    <link rel="stylesheet" href="journey.css?v=20261210-theme">
+    <link rel="stylesheet" href="portfolio.css?v=20261210-services">
 </head>
-<body class="home poster-layout">
+<body class="home portfolio-layout">
     <div class="scroll-progress" aria-hidden="true"></div>
 
-    <!-- Scene dots -->
-    <nav class="scene-dots" aria-label="Indice sezioni">
-        <a href="#intro" data-dot="intro" aria-label="Intro"></a>
-        <a href="#services-heading" data-dot="services-heading" aria-label="Servizi"></a>
-        <a href="#experience-heading" data-dot="experience-heading" aria-label="Percorso / Career path"></a>
-        <a href="#research-heading" data-dot="research-heading" aria-label="Ricerca / Research"></a>
-        <a href="#contact-heading" data-dot="contact-heading" aria-label="Contatti"></a>
+    <nav class="top-nav" aria-label="Portfolio">
+        <a class="portfolio-brand" href="/">Tommaso Patriti<span aria-hidden="true">.</span></a>
+        <div class="portfolio-nav-links">
+            <a href="#services-heading" data-it="Servizi" data-en="Services">Servizi</a>
+            <a href="#experience-heading" data-it="Percorso" data-en="Career path">Percorso</a>
+            <a href="#research-heading" data-it="Ricerca" data-en="Research">Ricerca</a>
+            <a href="#contact-heading" data-it="Contatti" data-en="Contact">Contatti</a>
+        </div>
+        <div class="lang-switcher">
+            <button type="button" class="lang-btn active" data-lang="it" aria-label="Italiano">IT</button>
+            <span class="lang-divider" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang="en" aria-label="English">EN</button>
+        </div>
     </nav>
 
-    <!-- Top Navigation -->
-    <nav class="top-nav">
-        <div class="nav-left">
-            <a href="/" aria-label="Home" style="text-decoration: none;"><img class="nav-logo" src="/assets/logos/logo-tp.png" alt="Tommaso Patriti — Sviluppo software" width="1283" height="1226"><span class="nav-wordmark" aria-hidden="true">TOMMASO<br>PATRITI<span>.</span></span></a>
-        </div>
-        <div class="nav-right">
-            <div class="lang-switcher">
-                <button class="lang-btn active" data-lang="it" aria-label="Italiano">IT</button>
-                <span class="lang-divider">/</span>
-                <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
-            </div>
-        </div>
-    </nav>
-    
-    <!-- Main Content -->
     <main id="human-view">
-        <!-- Opening hero -->
-        <div class="scene-sticky" id="intro">
-        <header class="hero">
-            <canvas class="hero-waves" aria-hidden="true"></canvas>
+        <header class="hero" id="intro">
             <div class="hero-content">
                 <h1 class="hero-title">
                     <span class="hero-title-line" data-it="Sviluppo" data-en="Software">Sviluppo</span>
-                    <span class="hero-title-line hero-title-accent" data-it="software" data-en="development">software</span>
-                    <span class="hero-title-line" data-it="Bologna" data-en="Bologna">Bologna</span>
+                    <span class="hero-title-line" data-it="software" data-en="development">software</span>
+                    <span class="hero-title-line hero-title-accent" data-it="Bologna" data-en="Bologna">Bologna</span>
                 </h1>
                 <p class="tagline" data-it="Sviluppo backend e API, progetto sistemi distribuiti e semplifico infrastrutture cloud." data-en="I build backends and APIs, design distributed systems, and simplify cloud infrastructure.">Sviluppo backend e API, progetto sistemi distribuiti e semplifico infrastrutture cloud.</p>
                 <div class="hero-links">
                     <a href="#services-heading" class="btn btn-primary">
-                        <i data-lucide="arrow-down"></i>
+                        <i data-lucide="arrow-down" aria-hidden="true"></i>
                         <span data-it="Vedi i servizi" data-en="Explore services">Vedi i servizi</span>
                     </a>
                     <a href="#contact-heading" class="btn btn-secondary">
-                        <i data-lucide="mail"></i>
+                        <i data-lucide="mail" aria-hidden="true"></i>
                         <span data-it="Contattami" data-en="Contact me">Contattami</span>
                     </a>
                 </div>
-
-
             </div>
 
-            <div class="hero-visual">
-                <div class="poster-monogram" aria-hidden="true"><span>TP<span class="poster-period">.</span></span></div>
-                <p class="location">
-                    <i data-lucide="map-pin"></i>
-                    Bologna, Italia
-                </p>
-                <p class="hero-signature">Tommaso Patriti</p>
-                <div class="profile-photo-container">
-                    <img src="https://avatars.githubusercontent.com/u/14377433?v=4" alt="Tommaso Patriti" class="profile-photo" loading="eager">
+            <figure class="hero-visual">
+                <div class="portfolio-photos">
+                    <div class="portfolio-photo-work">
+                        <img src="assets/photos/postazione-di-lavoro.webp"
+                            width="1050" height="1400" alt="Tommaso alla postazione di lavoro"
+                            data-alt-it="Tommaso alla postazione di lavoro" data-alt-en="Tommaso at his desk"
+                            fetchpriority="high" decoding="async">
+                    </div>
+                    <img class="portfolio-photo-portrait" src="https://avatars.githubusercontent.com/u/14377433?v=4"
+                        width="449" height="449" alt="Tommaso Patriti" decoding="async">
+                    <img class="portfolio-photo-group" src="assets/photos/foto-di-gruppo.webp"
+                        width="800" height="800" alt="Foto di gruppo alla laurea"
+                        data-alt-it="Foto di gruppo alla laurea" data-alt-en="Graduation group photo"
+                        decoding="async">
                 </div>
-            </div>
-
-            <div class="scroll-hint" aria-hidden="true">
-                <span class="scroll-hint-line"></span>
-                <span class="scroll-hint-text" data-it="scorri" data-en="scroll">scorri</span>
-            </div>
+                <figcaption class="portfolio-photo-caption">
+                    <span class="hero-signature">Tommaso Patriti</span>
+                    <span class="location"><i data-lucide="map-pin" aria-hidden="true"></i> Bologna, Italia</span>
+                </figcaption>
+            </figure>
         </header>
 
-        </div>
-
-        <!-- Services Section -->
         <section class="section reveal" aria-labelledby="services-heading">
             <h2 id="services-heading" class="section-title" data-it="Servizi" data-en="Services">Servizi</h2>
 
-            <div class="services-grid reveal-stagger">
-                <a href="/microservizi.html" class="service-card" style="text-decoration: none; color: inherit;">
-                    <i data-lucide="boxes" class="service-icon"></i>
-                    <h3 data-it="Architetture Microservizi" data-en="Microservices Architecture">Architetture Microservizi</h3>
-                    <p data-it="Progettazione e sviluppo di architetture distribuite scalabili, resilienti e manutenibili." data-en="Design and development of scalable, resilient, and maintainable distributed architectures.">Progettazione e sviluppo di architetture distribuite scalabili, resilienti e manutenibili.</p>
-                </a>
+            <div class="services-grid" id="all-services-heading">
+                <article class="service-card service-overview">
+                    <i data-lucide="layout-dashboard" class="service-icon" aria-hidden="true"></i>
+                    <h3><a href="/gestionali-pmi.html" data-it="Gestionali per PMI" data-en="Business software for SMEs">Gestionali per PMI</a></h3>
+                    <p data-it="Software su misura per gestire clienti, documenti, operazioni e flussi di lavoro in un unico posto." data-en="Custom software for managing customers, documents, operations and workflows in one place.">Software su misura per gestire clienti, documenti, operazioni e flussi di lavoro in un unico posto.</p>
+                    <div class="tech-tags">
+                        <a href="/cloud-devops.html"><span>Cloud</span></a>
+                        <a href="/react-development.html"><span>React</span></a>
+                        <a href="/angular-development.html"><span>Angular</span></a>
+                        <a href="/vue-development.html"><span>Vue.js</span></a>
+                        <a href="/api-rest-development.html"><span>API REST</span></a>
+                    </div>
+                    <details class="service-tech-details">
+                        <summary data-it="Altre tecnologie" data-en="More technologies">Altre tecnologie</summary>
+                        <div class="tech-tags">
+                            <a href="/backend-development.html"><span>Backend</span></a>
+                            <a href="/typescript-development.html"><span>TypeScript</span></a>
+                            <a href="/java-development.html"><span>Java / Spring Boot</span></a>
+                            <a href="/nodejs-development.html"><span>Node.js / NestJS</span></a>
+                            <a href="/python-development.html"><span>Python / FastAPI</span></a>
+                            <a href="/scala-development.html"><span>Scala / Akka</span></a>
+                            <a href="/microservizi.html"><span data-it="Microservizi" data-en="Microservices">Microservizi</span></a>
+                            <a href="/digitalocean-cloud.html"><span>DigitalOcean</span></a>
+                            <a href="/semplificazione-infrastrutture.html"><span data-it="Semplificazione infrastrutture" data-en="Infrastructure simplification">Semplificazione infrastrutture</span></a>
+                        </div>
+                    </details>
+                </article>
 
-                <a href="/cloud-devops.html" class="service-card" style="text-decoration: none; color: inherit;">
-                    <i data-lucide="cloud" class="service-icon"></i>
-                    <h3 data-it="Cloud & DevOps" data-en="Cloud & DevOps">Cloud & DevOps</h3>
-                    <p data-it="Implementazione di infrastrutture cloud-native con Docker, Kubernetes e CI/CD pipelines." data-en="Implementation of cloud-native infrastructures with Docker, Kubernetes, and CI/CD pipelines.">Implementazione di infrastrutture cloud-native con Docker, Kubernetes e CI/CD pipelines.</p>
-                </a>
+                <article class="service-card service-overview">
+                    <i data-lucide="smartphone" class="service-icon" aria-hidden="true"></i>
+                    <h3><a href="/app-ios-android.html" data-it="App iOS e Android" data-en="iOS and Android apps">App iOS e Android</a></h3>
+                    <p data-it="App per clienti e operatori, dallo sviluppo nativo alle soluzioni multipiattaforma." data-en="Customer and staff apps, from native development to cross-platform solutions.">App per clienti e operatori, dallo sviluppo nativo alle soluzioni multipiattaforma.</p>
+                    <div class="tech-tags">
+                        <a href="/app-ios-android.html#ios"><span>iOS</span></a>
+                        <a href="/app-ios-android.html#android"><span>Android</span></a>
+                        <a href="/app-ios-android.html#android"><span>Kotlin</span></a>
+                        <a href="/app-ios-android.html#ios"><span>Swift</span></a>
+                        <a href="/app-ios-android.html#flutter"><span>Flutter</span></a>
+                    </div>
+                </article>
 
-                <a href="/backend-development.html" class="service-card" style="text-decoration: none; color: inherit;">
-                    <i data-lucide="code-2" class="service-icon"></i>
-                    <h3 data-it="Backend Development" data-en="Backend Development">Backend Development</h3>
-                    <p data-it="Sistemi backend ad alte prestazioni in Java, Kotlin, Go e Python con focus su clean code." data-en="High-performance backend systems in Java, Kotlin, Go, and Python with a focus on clean code.">Sistemi backend ad alte prestazioni in Java, Kotlin, Go e Python con focus su clean code.</p>
-                </a>
+                <article class="service-card service-overview">
+                    <i data-lucide="graduation-cap" class="service-icon" aria-hidden="true"></i>
+                    <h3><a href="/formazione-aziendale-ai.html" data-it="Formazione aziendale sull’AI" data-en="AI training for businesses">Formazione aziendale sull’AI</a></h3>
+                    <p data-it="Workshop pratici per usare l’intelligenza artificiale nei flussi di lavoro del team." data-en="Hands-on workshops on using AI in your team’s day-to-day workflows.">Workshop pratici per usare l’intelligenza artificiale nei flussi di lavoro del team.</p>
+                    <div class="tech-tags">
+                        <a href="/formazione-aziendale-ai.html#strumenti-ai"><span>ChatGPT</span></a>
+                        <a href="/formazione-aziendale-ai.html#strumenti-ai"><span>Claude</span></a>
+                        <a href="/formazione-aziendale-ai.html#strumenti-ai"><span>Gemini</span></a>
+                        <a href="/formazione-aziendale-ai.html#workflow-ai"><span data-it="Automazioni" data-en="Automation">Automazioni</span></a>
+                    </div>
+                </article>
 
-                <a href="/semplificazione-infrastrutture.html" class="service-card" style="text-decoration: none; color: inherit;">
-                    <i data-lucide="shrink" class="service-icon"></i>
-                    <h3 data-it="Semplificazione Infrastrutture" data-en="Infrastructure Simplification">Semplificazione Infrastrutture</h3>
-                    <p data-it="Migrazione da infrastrutture complesse e costose verso soluzioni più semplici, efficienti e manutenibili." data-en="Migration from complex and expensive infrastructures to simpler, more efficient and maintainable solutions.">Migrazione da infrastrutture complesse e costose verso soluzioni più semplici, efficienti e manutenibili.</p>
-                </a>
-
-                <a href="/perizia-congruita-software-bologna.html" class="service-card service-card--wide">
+                <article class="service-card service-overview">
                     <i data-lucide="clipboard-check" class="service-icon" aria-hidden="true"></i>
-                    <h3 data-it="Perizie di congruità software" data-en="Software cost appraisals">Perizie di congruità software</h3>
-                    <p data-it="Verifica di preventivi, giornate e tariffe per software su misura. Relazioni firmate e perizie giurate secondo i requisiti dell’incarico." data-en="Review of quotes, effort and rates for bespoke software. Signed reports and sworn appraisals according to the engagement requirements.">Verifica di preventivi, giornate e tariffe per software su misura. Relazioni firmate e perizie giurate secondo i requisiti dell’incarico.</p>
-                </a>
-            </div>
-        </section>
+                    <h3><a href="/perizia-congruita-software-bologna.html" data-it="Perizie di congruità software" data-en="Software cost appraisals">Perizie di congruità software</a></h3>
+                    <p data-it="Valutazione di preventivi, giornate e tariffe. Relazioni firmate e perizie giurate secondo l’incarico." data-en="Assessment of quotes, effort and rates. Signed reports and sworn appraisals depending on the engagement.">Valutazione di preventivi, giornate e tariffe. Relazioni firmate e perizie giurate secondo l’incarico.</p>
+                    <div class="tech-tags">
+                        <a href="/perizia-congruita-software-bologna.html#metodo-di-stima"><span data-it="Verifica dei costi" data-en="Cost review">Verifica dei costi</span></a>
+                        <a href="/perizia-congruita-software-bologna.html#incarichi"><span data-it="Relazioni e perizie" data-en="Reports and appraisals">Relazioni e perizie</span></a>
+                    </div>
+                </article>
 
+                <article class="service-card service-overview">
+                    <i data-lucide="credit-card" class="service-icon" aria-hidden="true"></i>
+                    <h3><a href="/integrazioni-pagamenti.html" data-it="Integrazioni e sistemi di pagamento" data-en="Integrations and payment systems">Integrazioni e sistemi di pagamento</a></h3>
+                    <p data-it="Collego gestionali, siti e app a servizi esterni e a pagamenti online o in presenza con Stripe, SumUp, Nexi e altri provider." data-en="Connect business software, websites and apps to external services and online or in-person payments with Stripe, SumUp, Nexi and other providers.">Collego gestionali, siti e app a servizi esterni e a pagamenti online o in presenza con Stripe, SumUp, Nexi e altri provider.</p>
+                    <div class="tech-tags">
+                        <a href="/integrazioni-pagamenti.html#stripe"><span>Stripe</span></a>
+                        <a href="/integrazioni-pagamenti.html#sumup"><span>SumUp</span></a>
+                        <a href="/integrazioni-pagamenti.html#nexi-paypal"><span>Nexi</span></a>
+                        <a href="/integrazioni-pagamenti.html#nexi-paypal"><span>PayPal</span></a>
+                        <a href="/integrazioni-pagamenti.html#webhook"><span>Webhook</span></a>
+                    </div>
+                </article>
 
-        <!-- All Services Section -->
-        <section class="section reveal" aria-labelledby="all-services-heading">
-            <h2 id="all-services-heading" class="section-title" data-it="Tutti i servizi" data-en="All services">Tutti i servizi</h2>
-
-            <div class="service-directory">
-            <div class="service-category">
-                <h3 class="service-category-title" data-it="Frontend Development" data-en="Frontend Development">Frontend Development</h3>
-                <div class="tech-tags">
-                    <a href="/react-development.html" style="text-decoration: none;"><span>React</span></a>
-                    <a href="/angular-development.html" style="text-decoration: none;"><span>Angular</span></a>
-                    <a href="/vue-development.html" style="text-decoration: none;"><span>Vue.js</span></a>
-                    <a href="/typescript-development.html" style="text-decoration: none;"><span>TypeScript</span></a>
-                </div>
-            </div>
-
-            <div class="service-category">
-                <h3 class="service-category-title" data-it="Backend & Linguaggi" data-en="Backend & Languages">Backend & Linguaggi</h3>
-                <div class="tech-tags">
-                    <a href="/backend-development.html" style="text-decoration: none;"><span data-it="Backend su misura" data-en="Custom Backend">Backend su misura</span></a>
-                    <a href="/java-development.html" style="text-decoration: none;"><span>Java / Spring Boot</span></a>
-                    <a href="/nodejs-development.html" style="text-decoration: none;"><span>Node.js / NestJS</span></a>
-                    <a href="/python-development.html" style="text-decoration: none;"><span>Python / FastAPI</span></a>
-                    <a href="/scala-development.html" style="text-decoration: none;"><span>Scala / Akka</span></a>
-                </div>
-            </div>
-
-            <div class="service-category">
-                <h3 class="service-category-title" data-it="Cloud & Infrastructure" data-en="Cloud & Infrastructure">Cloud & Infrastructure</h3>
-                <div class="tech-tags">
-                    <a href="/cloud-devops.html" style="text-decoration: none;"><span>Cloud & DevOps</span></a>
-                    <a href="/digitalocean-cloud.html" style="text-decoration: none;"><span>DigitalOcean</span></a>
-                    <a href="/semplificazione-infrastrutture.html" style="text-decoration: none;"><span data-it="Semplificazione Infrastrutture" data-en="Infrastructure Simplification">Semplificazione Infrastrutture</span></a>
-                </div>
-            </div>
-
-            <div class="service-category">
-                <h3 class="service-category-title" data-it="API, Sistemi & IoT" data-en="API, Systems & IoT">API, Sistemi & IoT</h3>
-                <div class="tech-tags">
-                    <a href="/api-rest-development.html" style="text-decoration: none;"><span>API REST</span></a>
-                    <a href="/microservizi.html" style="text-decoration: none;"><span data-it="Microservizi" data-en="Microservices">Microservizi</span></a>
-                    <a href="/iot-embedded.html" style="text-decoration: none;"><span data-it="IoT & Embedded" data-en="IoT & Embedded">IoT & Embedded</span></a>
-                </div>
-            </div>
+                <article class="service-card service-overview">
+                    <i data-lucide="radio" class="service-icon" aria-hidden="true"></i>
+                    <h3><a href="/iot-embedded.html" data-it="Progetti IoT e sistemi embedded" data-en="IoT and embedded projects">Progetti IoT e sistemi embedded</a></h3>
+                    <p data-it="Prototipi con sensori e dispositivi connessi, dalla raccolta dei dati alla telemetria." data-en="Prototypes with sensors and connected devices, from data collection to telemetry.">Prototipi con sensori e dispositivi connessi, dalla raccolta dei dati alla telemetria.</p>
+                    <div class="tech-tags">
+                        <a href="/iot-embedded.html#progetti-iot"><span>LoRa Mesh</span></a>
+                        <a href="/iot-embedded.html#tecnologie-iot"><span>MQTT</span></a>
+                        <a href="/iot-embedded.html#tecnologie-iot"><span>ESP32</span></a>
+                        <a href="/iot-embedded.html#tecnologie-iot"><span>Raspberry Pi</span></a>
+                    </div>
+                </article>
             </div>
         </section>
 
@@ -1116,7 +1118,7 @@
     </div>
 
     <script src="analytics.js?v=20261021-contact-events-2"></script>
-<script src="script.js?v=20261128-machine"></script>
+    <script src="script.js?v=20261210-portfolio"></script>
     <script src="cv-data.js?v=20261129-restored"></script>
     <script src="journey.js?v=11" defer></script>
     <script src="assets/vendor/jspdf.umd.min.js" defer></script>
