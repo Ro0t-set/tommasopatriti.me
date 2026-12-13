@@ -46,6 +46,8 @@ Iscritto all’Albo dell’Ordine degli Ingegneri della Provincia di Bologna. Co
 - [Paper IEEE CCNC su LoRa Mesh](https://doi.org/10.1109/CCNC51644.2023.10060829): Rete mesh LoRa per la comunicazione tra dispositivi IoT marittimi.
 - [Tesi magistrale UniBo e Dallara](https://amslaurea.unibo.it/id/eprint/34457/): Simulazioni cloud, Kubernetes e autoscaling.
 - [DISCOV.ER](https://tommasopatriti.me/machine/#ricerca): Previsione di dati ambientali con l’Università di Bologna.
+- [Wi-Fi BCM4388 in italiano](https://tommasopatriti.me/research/bcm4388/it/) · Analisi con Ghidra del Wi-Fi dell’Air M4 e ipotesi sulla maschera RXIQ.
+- [BCM4388 Wi-Fi in English](https://tommasopatriti.me/research/bcm4388/en/) · M4 Air firmware comparison and a testable RXIQ hypothesis.
 - [F1TENTH in italiano](https://tommasopatriti.me/research/f1tenth-weight-space/it/): Studio sperimentale sulla modifica dei pesi di una rete di guida autonoma.
 - [F1TENTH in English](https://tommasopatriti.me/research/f1tenth-weight-space/en/): Experimental study of direct policy weight editing for autonomous racing.
 

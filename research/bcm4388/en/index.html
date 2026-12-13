@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can the Wi-Fi in a MacBook Air work as an SDR? · Tommaso Patriti</title>
+<meta name="description" content="Tracing the Broadcom BCM4388 on an M4 MacBook Air with Ghidra and Astra 6.3 Alto. Seven firmware images, a bitmask and the limits of CSI and I/Q access.">
+<meta name="author" content="Tommaso Patriti">
+<meta name="theme-color" content="#f0f0ee">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://tommasopatriti.me/research/bcm4388/en/">
+<link rel="alternate" hreflang="it" href="https://tommasopatriti.me/research/bcm4388/it/"><link rel="alternate" hreflang="en" href="https://tommasopatriti.me/research/bcm4388/en/"><link rel="alternate" hreflang="x-default" href="https://tommasopatriti.me/research/bcm4388/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Can the Wi-Fi in a MacBook Air work as an SDR?">
+<meta property="og:url" content="https://tommasopatriti.me/research/bcm4388/en/">
+<meta property="og:description" content="Tracing the Broadcom BCM4388 on an M4 MacBook Air with Ghidra and Astra 6.3 Alto. Seven firmware images, a bitmask and the limits of CSI and I/Q access.">
+<meta property="og:image" content="https://tommasopatriti.me/research/bcm4388/assets/share.png">
+<meta property="og:image:alt" content="BCM4388 · MacBook Air M4 · 1100 = 12">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Can the Wi-Fi in a MacBook Air work as an SDR?", "description": "Tracing the Broadcom BCM4388 on an M4 MacBook Air with Ghidra and Astra 6.3 Alto. Seven firmware images, a bitmask and the limits of CSI and I/Q access.", "image": "https://tommasopatriti.me/research/bcm4388/assets/share.png", "datePublished": "2026-12-13", "inLanguage": "en", "author": {"@type": "Person", "name": "Tommaso Patriti", "url": "https://tommasopatriti.me/"}, "url": "https://tommasopatriti.me/research/bcm4388/en/", "mainEntityOfPage": "https://tommasopatriti.me/research/bcm4388/en/", "isBasedOn": "https://github.com/Ro0t-set/bcm4388-wifi-notes"}</script>
+<script defer src="/analytics.js"></script>
+<script defer src="../assets/article.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="/"><b aria-hidden="true">TP</b>Tommaso Patriti</a>
+<nav class="languages" aria-label="Language"><a lang="it" hreflang="it" href="../it/">IT</a><a lang="en" hreflang="en" href="../en/" aria-current="page">EN</a></nav>
+</div></header>
+<main id="content" class="wrap">
+<div class="hero"><div>
+<div class="meta"><a href="/#research-heading">Research</a> / BCM4388 / <time datetime="2026-12-13">13 Dec 2026</time></div>
+<h1>Can the Wi-Fi in a MacBook Air work as an SDR?</h1><p class="lede">This started while I was messing around with Astra 6.3 Alto. I wanted to listen to radio signals on my Mac without changing its firmware. I ended up with seven Wi-Fi firmware images and a number to explain, 12.</p><div class="links"><a class="cta" href="https://github.com/Ro0t-set/bcm4388-wifi-notes">Code on GitHub ↗</a>
+<a href="#start">Read the study ↓</a></div>
+</div><img src="../assets/cover.svg" width="600" height="490" alt="Illustration of the BCM4388 with the binary mask 1100"></div><div class="grid"><nav class="toc" aria-label="Contents">
+<h2>On this page</h2><ol><li><a href="#start"><span>01</span>Start here</a></li><li><a href="#signal"><span>02</span>What we measured</a></li><li><a href="#identity"><span>03</span>Identify the files</a></li><li><a href="#mask"><span>04</span>The number 12</a></li><li><a href="#buffer"><span>05</span>Two leads</a></li><li><a href="#host"><span>06</span>The CSI path</a></li><li><a href="#ghidra"><span>07</span>Ghidra and ROM</a></li><li><a href="#next"><span>08</span>How to help</a></li><li><a href="#refs"><span>09</span>Sources and code</a></li></ol>
+<a href="https://github.com/Ro0t-set/bcm4388-wifi-notes/blob/main/METHODS.md">Methods ↗</a></nav>
+<article><section id="start"><span class="num">BCM4388 / 01</span><h2>The line that fooled me</h2>
+<p>Two lines turned up in the Wi-Fi configuration on my M4 MacBook Air. The first seemed to answer my question. Making sense of the second took a comparison across three chip revisions.</p>
+<pre tabindex="0"><code>enable_ppkt_rxiq=1
+ppkt_rxiq_bw=12</code></pre>
+<p>A software-defined radio (SDR) moves part of the radio’s work into software. To demodulate an arbitrary signal on the Mac I wanted its in-phase (I) and quadrature (Q) components in time order, a known representation and a sampling rate. The name of a configuration key sounded promising. Following it led me to an operation that produces <strong>one bit</strong>.</p>
+<aside class="ai"><span class="type">How I used AI</span>I used AI throughout this project. My session label was <strong>Astra 6.3 Alto</strong>. I asked the question, pushed back when something seemed off, brought in some of the sources and set the constraint of leaving the driver and firmware intact. AI did much of the hands-on work. It ran Ghidra, wrote and executed scripts, compared files, searched for sources, made the figures and drafted both language editions. Its interpretations can be wrong. That’s why I’ve included the checks, limitations and ways to disprove them.</aside>
+<h3>If you have five minutes</h3>
+<p>If you’re looking for a command to read I/Q samples or CSI from a stock BCM4388 C2, you can stop here. <strong>I found no verified command and collected neither kind of data.</strong> If you’re examining the same firmware, start with the hash. If you’re curious about the number 12, <a href="#mask">try the simulator</a>.</p>
+<pre tabindex="0"><code>git clone https://github.com/Ro0t-set/bcm4388-wifi-notes.git
+cd bcm4388-wifi-notes
+python3 -m unittest -v
+python3 mask.py</code></pre>
+<p>Python 3.9 or later is enough. The five tests use synthetic inputs. They exercise the maths, file counting, links, table reads and rejection of an unknown file. They pass even without Wi-Fi hardware. Comparing a real installation takes the next few steps.</p>
+</section>
+<section id="signal"><span class="num">BCM4388 / 02</span><h2>Two signals a power meter can’t tell apart</h2>
+<p>The first real measurement is the easiest to repeat. I queried the active connection with CoreWLAN. The program reads channel, width, received signal strength and noise. It performs no scans and prints no device or network identifiers.</p>
+<pre tabindex="0"><code>mkdir -p local
+swiftc Radio.swift -o local/radio
+./local/radio 3</code></pre>
+<table><thead><tr><th scope="col">Local time</th><th scope="col">Channel</th><th scope="col">Width</th><th scope="col">RSSI</th><th scope="col">Noise</th></tr></thead><tbody><tr><td>20:14:19</td><td>56</td><td>160 MHz</td><td>−45 dBm</td><td>−93 dBm</td></tr><tr><td>20:14:20</td><td>56</td><td>160 MHz</td><td>−45 dBm</td><td>−93 dBm</td></tr><tr><td>20:14:21</td><td>56</td><td>160 MHz</td><td>−45 dBm</td><td>−93 dBm</td></tr></tbody></table>
+<p>On 13 December 2026, subtracting the noise reading from RSSI gave 48 dB. All three calls may have returned a cached measurement. Channel width describes the connection. Treating it as a sampling rate would be a mistake.</p>
+<figure><img src="../assets/iq.svg" loading="lazy" width="720" height="330" alt="Two paths with unit power and opposite phase changes"><figcaption><b>FIG. 01 / </b>Synthetic example. Both signals start at (1, 0). A rotates by +90°, B by −90°. I² + Q² stays at 1 throughout.</figcaption></figure>
+<p>The plot shows what even a perfect power meter would lose. Ordered samples tell me which way the phase turns. Power alone makes these examples indistinguishable. This code computes the phase change between each pair of points.</p>
+<pre tabindex="0"><code>from cmath import phase
+from math import degrees
+
+start = 1 + 0j
+for end in (1j, -1j):
+    turn = phase(end * start.conjugate())
+    print(abs(end)**2, degrees(turn))
+# 1.0   90.0
+# 1.0  -90.0</code></pre>
+<p>Channel state information (CSI) can also contain complex numbers. In that case they describe an estimated channel response on the subcarriers of a Wi-Fi packet. An index can stand for frequency, antenna or stream. To interpret a pair of numbers you need to know what changes when you step to the next pair.</p>
+</section>
+<section id="identity"><span class="num">BCM4388 / 03</span><h2>Before opening Ghidra, check the file</h2>
+<p>My Mac identifies as <code>Mac16,12</code>. The system reported macOS 27.2.1, build 26B131. In the I/O Registry I compared module metadata, the files requested by the driver and the firmware version. The module was garden, revision C2. The request for <code>garden.trx</code> resolved to <code>guam.trx</code>.</p>
+<p>The version <code>23.10.1042.0.41.51.242</code> occurs in multiple images. Among the seven BCM4388 files, only guam had the reported FWID <code>01-ba1b359c</code>. That gives me confidence about which file was requested. I did not compare it with live chip memory.</p>
+<pre tabindex="0"><code>mkdir -p local
+python3 inventory.py &gt; local/images.csv
+python3 inventory.py --configs &gt; local/configs.csv
+diff -u data/images.csv local/images.csv
+diff -u data/configs.csv local/configs.csv</code></pre>
+<p>These commands read the installed AppleBCMWLAN driver’s Firmware folder. For a collection on another system, pass <code>--root</code> to inventory.py pointing at the parent of the C-4388 directories. An empty diff means the inventoried fields match. A Mac with different hardware may still ship the files.</p>
+<table><thead><tr><th scope="col">Revision</th><th scope="col">TRX</th><th scope="col">Resolved .txt</th><th scope="col">Unique contents</th></tr></thead><tbody><tr><td>B0</td><td>2</td><td>100</td><td>6</td></tr><tr><td>C0</td><td>3</td><td>135</td><td>44</td></tr><tr><td>C2</td><td>2</td><td>20</td><td>14</td></tr><tr><td>Total</td><td>7</td><td>255</td><td>64</td></tr></tbody></table>
+<p>All 255 paths contain the two lines we started with. Deduplicating by SHA-256 leaves 64 configurations. All of them came from one machine. A different value in your collection would be more informative than another identical copy.</p>
+<aside class=""><span class="type">A shortcut</span>I also checked <code>/usr/share/firmware/wifi</code>. All six BCM4388 TRX files there were the same underlying files as in the bundle, checked with <code>samefile</code>. Compare before decompiling twice. In the other direction, the name miyake.trx occurs in both B0 and C0 with different hashes.</aside>
+</section>
+<section id="mask"><span class="num">BCM4388 / 04</span><h2>Following one bit across three revisions</h2>
+<p>I searched the TRX for the two strings and followed references to their names. In C2 the configuration routine stores two one-byte results in different structures. Another routine finds the enable field, gets a mask and an index from separate calls and passes a value to a consumer. This is a minimal model of the observed step, with names chosen for readability.</p>
+<pre tabindex="0"><code>def selected_bit(enabled, mask, index):
+    if not enabled:
+        return 0
+    return (mask &gt;&gt; index) &amp; 1</code></pre>
+<p>An earlier condition can exit the routine before this step. The body of the mask reader is missing from the C2 file. On B0 and C0 the reader returns a byte at the offset where the C2 configuration stores <code>ppkt_rxiq_bw</code>. Connecting that field to the mask is therefore a cross-revision inference.</p>
+<h3>Where the width labels came from</h3>
+<p>In each of the five B0 and C0 files, two sites call the same function. At one site the result selects a bit. At the other it feeds <code>10 &lt;&lt; (index + 1)</code>. For indices 0 through 3 that gives 20, 40, 80 and 160. In one C0 image the next function explicitly compares its argument with 160. The surrounding channel fields agree with public Broadcom definitions.</p>
+<p>The same arithmetic sequence is absent on C2. In guam I could follow nine direct calls to the external index function. One caller reads five tables. The pointers are eight bytes apart, enough for four 16-bit integers. I read the numbers in pointer order, using little-endian decoding.</p>
+<pre tabindex="0"><code>python3 check.py
+# guam.trx · C2
+# 895 895 832 832
+# 864 864 646 646
+# 150 150 189 189
+# 947 947 647 647
+# 232 232 240 240</code></pre>
+<p>Every row groups the first two columns together and the last two together. The mask 12 splits the indices the same way. Other parameters could share this grouping. I give this pattern less weight than the arithmetic in the earlier firmware.</p>
+<div class="lab"><h3>Try the mask</h3><p>Pick a proposed width. Bits appear in ascending index order, least significant first. This model assumes the control is enabled. No command reaches the radio.</p><div class="controls" role="group" aria-label="Try the mask"><button type="button" aria-pressed="false">20 MHz<span>index 0</span><b>0</b></button><button type="button" aria-pressed="false">40 MHz<span>index 1</span><b>0</b></button><button type="button" aria-pressed="false">80 MHz<span>index 2</span><b>1</b></button><button type="button" aria-pressed="true">160 MHz<span>index 3</span><b>1</b></button></div><output aria-live="polite">Predicted value · (12 &gt;&gt; 3) &amp; 1 = 1</output></div>
+<aside class=""><span class="type">Testable hypothesis</span><strong>12 may select the 80 and 160 MHz classes.</strong> Bits 2 and 3 are certainly set. Confirming the physical interpretation requires the missing C2 index mapping. Another CoreWLAN reading at 160 MHz would leave that question open.</aside>
+<p>To repeat the comparison on another revision, pass its file path to <code>python3 check.py</code>. The program identifies the image by SHA-256 before using offsets. With no arguments it checks guam.trx even on a machine that loads another image. If it reports <code>Unknown SHA-256</code>, keep the inventory and start again from the name references. Reusing guam offsets on a different build can produce deceptively plausible numbers.</p>
+</section>
+<section id="buffer"><span class="num">BCM4388 / 05</span><h2>A buffer’s name and what it contains</h2>
+<figure><img src="../assets/matrix-en.svg" loading="lazy" width="720" height="340" alt="Four strings across two B0, three C0 and two C2 images"><figcaption><b>FIG. 02 / </b>Fraction of images containing each literal name. Build choices can also explain a missing string.</figcaption></figure>
+<h3>First lead · sample_collect_buf_sz</h3>
+<p>Matthias Schulz’s dissertation describes short sample captures on earlier Broadcom chips. I searched for the collection feature across revisions. In B0 and C0 the buffer size name has a reference in a table of twelve-byte records. The corresponding type in a public Broadcom structure is an unsigned 32-bit integer. That fits a size. We still don’t know how many samples the buffer could hold or where they are.</p>
+<p>Two C0 images and both C2 images carry the same microcode tag, <code>1526.100@48593</code>. Only the C0 files in this group contain the name. The tag alone would have predicted the wrong set of names. I did not compare the underlying microcode byte for byte.</p>
+<h3>Second lead · phy_rxiqest_sweep</h3>
+<p>This entry survives into C2. Its descriptor suggests a buffer with a minimum length of eight bytes. I followed the table reference to a candidate handler. Under the public Broadcom convention both expected cases land on the default branch. The predicted result is −23, consistent with <code>BCME_UNSUPPORTED</code>.</p>
+<p>As a control I applied the same reasoning to two adjacent entries, <code>wake_event</code> and <code>wake_timer</code>. Both have dedicated paths. This is a static interpretation of one handler. I never observed that error on the radio. A separate path could exist. The public inventory counts the names and leaves this part to manual review.</p>
+</section>
+<section id="host"><span class="num">BCM4388 / 06</span><h2>What does the Mac driver see?</h2>
+<p>On the macOS side, <code>getSENSING_DATA</code> delegates to <code>AppleBCMWLANSensingAdapter</code>. I also found a completion notification. The payload at that call is a four-byte status. A completion message tells us little about the size of any result stored elsewhere.</p>
+<p>To avoid chasing a name without callers, I compared two IO80211DriverKit tables. For RSSI and noise, forwarding can be traced to dedicated methods. I used these as controls for what a convincing call chain would look like.</p>
+<table><thead><tr><th scope="col">Observation in the studied build</th><th scope="col">Count</th></tr></thead><tbody><tr><td>Populated external entries</td><td>221</td></tr><tr><td>Populated internal entries</td><td>252</td></tr><tr><td>Pairs with direct branch to a same-name method</td><td>104</td></tr><tr><td>Pairs matched by position only</td><td>117</td></tr><tr><td>Of those 117, pairs with an unresolved indirect branch</td><td>64</td></tr></tbody></table>
+<p>The trap here is that matching table positions do not prove a call. I found no explicit CSI or SENSING name among the registered labels. Indirect jumps and other components leave the question open. These counts describe the framework extract from my Mac. They cannot establish API availability across macOS versions.</p>
+</section>
+<section id="ghidra"><span class="num">BCM4388 / 07</span><h2>Where the bytes run out</h2>
+<p>I imported guam.trx into Ghidra 12.2 as a raw binary using <code>ARM:LE:32:v8T</code> and base <code>0x200000</code>. I chose Thumb mode to decode these instructions. The Apple driver’s initialization routine and public brcmfmac work agree on this base. Nine string references also line up under this interpretation.</p>
+<p>The driver memory table has seven matching descriptors across the two Apple variants I examined. The PCIe function that reads RAM size identifies a region of 3,014,656 bytes. The imported file covers 1,858,007 bytes. Subtracting these numbers would give a misleading estimate of ROM size.</p>
+<figure><img src="../assets/map-en.svg" loading="lazy" width="720" height="375" alt="Unidentified 2 MiB lower region followed by RAM containing guam.trx"><figcaption><b>FIG. 03 / </b>Proportional view of the static model. The question mark matters. I did not read the chip’s physical ROM.</figcaption></figure>
+<p>If your image matches, follow the <a href="https://github.com/Ro0t-set/bcm4388-wifi-notes/blob/main/METHODS.md#ghidra">Ghidra notes</a> and run <code>CheckCoverage.java</code> on a local copy. It checks the hash and looks for the four branch destinations in initialized project memory. An instruction Ghidra has not decoded is inconclusive. Check Thumb mode and the base before attributing missing code to ROM.</p>
+<pre tabindex="0"><code>mask                  → false
+index                 → false
+bit consumer          → false
+configuration reader  → false</code></pre>
+<p>All four destinations fall in the lower region. Two corresponding functions are visible in the earlier images. Moving code into ROM would fit that evidence. An alias or another preloaded component could also explain those addresses.</p>
+<h3>A false alarm in the first jump</h3>
+<p>Even the first jump in the file initially appeared to point outside it. In Linux the first word has a special role as the startup vector. With a zero origin for the initial vector, the eight branches lead to consistent instruction patterns across the seven images. On guam two startup routines became readable. Applying that translation to the rest of the file would break the references we had already checked.</p>
+</section>
+<section id="next"><span class="num">BCM4388 / 08</span><h2>What would change my mind</h2>
+<p>If you pick this up, a documented counterexample would help more than another screenshot showing 160 MHz. I have three open questions.</p>
+<ol><li><strong>Which index does C2 actually use?</strong> A verifiable mapping from index 2 to a width other than 80 MHz would disprove my table.</li><li><strong>Are there different configurations?</strong> If you find another pair of values, report the revision, build and whether the file was requested by the driver or simply present on disk.</li><li><strong>What reaches the Mac?</strong> Identifying I/Q requires sample order, representation and sample rate. A convincing test would show a spectral peak following changes in a controlled reference signal. For CSI we would need to associate estimates with subcarriers and packets instead.</li></ol>
+<p>You can <a href="https://github.com/Ro0t-set/bcm4388-wifi-notes/issues">open a GitHub issue</a> with the model, OS version, hash, expected result and actual observation. Please omit proprietary files, full decompiler output, raw logs, network identifiers and serial numbers.</p>
+<aside class=""><span class="type">Where I’m leaving this</span>My Mac’s Wi-Fi is still doing Wi-Fi. What I can leave behind is a way to distinguish a control bit, a channel estimate and a stream of samples. If that saves you an evening chasing a buffer name, the experiment was worth doing.</aside>
+</section>
+<section id="refs"><span class="num">BCM4388 / 09</span><h2>Code, comparisons and reading</h2>
+<ul><li><a href="https://github.com/Ro0t-set/bcm4388-wifi-notes/tree/4508ab74c0561e65dbac7ab9a50b19abe375591e">GitHub · 4508ab7</a> · Repository snapshot used in the article, with CSVs, tests and scripts.</li><li><a href="https://developer.apple.com/documentation/corewlan/cwinterface">Apple · CWInterface</a> · Public connection measurements.</li><li><a href="https://github.com/torvalds/linux/blob/master/drivers/net/wireless/broadcom/brcm80211/include/brcmu_d11.h#L68-L76">Linux · brcmu_d11.h</a> · Public width codes use a different starting value from the proposed indices.</li><li><a href="https://lists.openwall.net/linux-kernel/2026/09/25/1163">brcmfmac · BCM4388</a> · Proposed chip support and RAM base.</li><li><a href="https://lists.openwall.net/linux-kernel/2026/09/25/1151">brcmfmac · PCIe</a> · Distinction between RAM and ROM banks.</li><li><a href="https://github.com/torvalds/linux/blob/master/drivers/net/wireless/broadcom/brcm80211/brcmfmac/pcie.c">Linux · pcie.c</a> · Role of the first firmware word during startup.</li><li><a href="https://android.googlesource.com/kernel/amlogic-tv-modules/dhd-driver/%2B/848138121a6d66498c71dde25d5c6adb34385126/bcmdhd.1.579.77.41.1.cn/include/bcmutils.h#197">Broadcom · bcm_iovar_t</a> · Reference layout for types and operations.</li><li><a href="https://android.googlesource.com/kernel/omap/%2B/7cf41169472287361415eb39c67093fc4513feb0/drivers/net/wireless/bcmdhd/include/bcmutils.h">Broadcom · BCME_UNSUPPORTED</a> · Interpretation of code −23.</li><li><a href="https://tuprints.ulb.tu-darmstadt.de/bitstreams/0ecb09fb-4c39-46b8-a1ee-37f72003608f/download#page=39">Matthias Schulz · Teaching Your Wireless Card New Tricks</a> · Limited sample captures on other Broadcom hardware.</li><li><a href="https://github.com/seemoo-lab/nexmon_csi">Nexmon CSI</a> · Examples on other chips with modified firmware.</li><li><a href="https://marc.info/?l=openbsd-tech&amp;m=169678689715399&amp;w=2">OpenBSD · Mark Kettenis</a> · BCM4388 work on the M2 Pro Mac mini and pointers to Asahi commits.</li></ul></section></article></div></main>
+<footer class="wrap"><span>Tommaso Patriti · 2026</span><a href="/#research-heading">More research</a><a href="/#privacy">Privacy</a></footer>
+</body></html>

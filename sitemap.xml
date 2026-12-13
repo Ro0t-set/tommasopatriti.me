@@ -4,7 +4,7 @@
         <loc>https://tommasopatriti.me/</loc>
         <priority>1.0</priority>
         <changefreq>weekly</changefreq>
-        <lastmod>2026-12-10</lastmod>
+        <lastmod>2026-12-13</lastmod>
     </url>
     <url>
         <loc>https://tommasopatriti.me/microservizi.html</loc>
@@ -100,6 +100,9 @@
         <changefreq>monthly</changefreq>
         <lastmod>2026-12-10</lastmod>
     </url>
+    <url><loc>https://tommasopatriti.me/research/bcm4388/</loc><lastmod>2026-12-13</lastmod></url>
+    <url><loc>https://tommasopatriti.me/research/bcm4388/it/</loc><lastmod>2026-12-13</lastmod></url>
+    <url><loc>https://tommasopatriti.me/research/bcm4388/en/</loc><lastmod>2026-12-13</lastmod></url>
     <url><loc>https://tommasopatriti.me/research/f1tenth-weight-space/</loc><lastmod>2026-11-03</lastmod></url>
     <url><loc>https://tommasopatriti.me/research/f1tenth-weight-space/it/</loc><lastmod>2026-11-03</lastmod></url>
     <url><loc>https://tommasopatriti.me/research/f1tenth-weight-space/it/methods/</loc><lastmod>2026-11-03</lastmod></url>
